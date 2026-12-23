@@ -1,0 +1,1 @@
+{"id":4092,"task_id":"books/quran/s044/v039","owner":"jadmadi","agent":"opencode","model":"deepseek-v4.1-flash","checker":"links-0.3.0","created_at":"2026-12-23 03:45:56","result":{"task":"books/quran/s044/v039","links":[{"id":"c1","yes":false}]},"output":{"unit":"quran/044/039","links":[{"id":"c1","yes":false}]},"name":null,"credit_off":0}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://waqftech.org/schemas/waqf-dpl-1.0.json",
+  "schemaVersion": 1,
+  "licenseLevel": "WaqfDPL-Khayri-Mulzim 1.0",
+  "licensor": "jadmadi",
+  "effectiveDate": "2026-12-23",
+  "licenseFile": "LICENSE.md",
+  "licenseUrl": "https://waqftech.org/license/1.0",
+  "licenseEvidenceUrl": "https://github.com/jadmadi/dhad-data/blob/main/LICENSE.md",
+  "work": {
+    "name": "Dhad-contribution-data",
+    "repo": "https://github.com/jadmadi/dhad-data",
+    "site": "https://github.com/jadmadi/dhad-data"
+  }
+}
