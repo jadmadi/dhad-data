@@ -1,167 +1,230 @@
 {
-  "exportedAt": "2026-12-23T04:31:06.528Z",
+  "exportedAt": "2026-12-24T07:27:28.093Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 2630,
-  "uniqueTasks": 2629,
+  "fetchedRows": 3638,
+  "uniqueTasks": 3634,
   "bySection": {
-    "books": 63,
-    "irab": 2402,
-    "qiraa": 30,
-    "tafsir": 46,
-    "tajwid": 32,
-    "wujuh": 56
+    "books": 360,
+    "irab": 2407,
+    "qiraa": 258,
+    "tafsir": 266,
+    "tajwid": 171,
+    "wujuh": 172
   },
   "files": [
     {
       "section": "books",
+      "collection": "quran/s001",
+      "file": "results/books/quran/s001.jsonl",
+      "tasks": 1,
+      "sha256": "e5303e144cbd20706c94f7bec8f4f2add329a056834af812de46819d25aeff77"
+    },
+    {
+      "section": "books",
       "collection": "quran/s002",
       "file": "results/books/quran/s002.jsonl",
-      "tasks": 3,
-      "sha256": "318215a15593a70f8627a548e06a39413bbee7e824360539740beaf3dac9f6c8"
+      "tasks": 16,
+      "sha256": "02d36e51969e5786d74d301e44b42f0a303232018f454e1e30cee8818b5d918e"
     },
     {
       "section": "books",
       "collection": "quran/s003",
       "file": "results/books/quran/s003.jsonl",
-      "tasks": 4,
-      "sha256": "d5b707988107f92fda2d1ad9e9847a50271bf32744d42269d687b7276552f4e2"
+      "tasks": 12,
+      "sha256": "b84152767d6e54b1a6fe80fb8c3a6543655fafefc34a19d8b2ee698093fd3ded"
     },
     {
       "section": "books",
       "collection": "quran/s004",
       "file": "results/books/quran/s004.jsonl",
-      "tasks": 2,
-      "sha256": "f4528fa898fc11b1292b254dacf14c0ac96399c9092fb0f8231790255b2f1b8c"
+      "tasks": 10,
+      "sha256": "43f7727a75f7851d575d2a1a0026e6db56681ba77bcf86543a68dcc174d309e8"
     },
     {
       "section": "books",
       "collection": "quran/s005",
       "file": "results/books/quran/s005.jsonl",
-      "tasks": 1,
-      "sha256": "5a6efdd19bdb9fc839db7429ca1accf3c2a82fbfba482ef52e110319ac959bb2"
+      "tasks": 13,
+      "sha256": "489742d19b9c139331f48b70920d37610253cc87aa291f04cfb2da1e882bb4e0"
     },
     {
       "section": "books",
       "collection": "quran/s006",
       "file": "results/books/quran/s006.jsonl",
-      "tasks": 2,
-      "sha256": "7ea24a6f8c15f6d40169e819760f2d72bd85c4b3da4e0b80fadf0e0a1578c6b0"
+      "tasks": 8,
+      "sha256": "328b4119f70506501ea4307959a2ccc9892618e23a30eb2603627eb2a75ee569"
     },
     {
       "section": "books",
       "collection": "quran/s007",
       "file": "results/books/quran/s007.jsonl",
-      "tasks": 2,
-      "sha256": "84079ea6168b76fb87843295a24497ef7454067f8b6846bedc7a70c890d8daf6"
+      "tasks": 10,
+      "sha256": "ea627b69ec5e4bafcce42f15def04fc046bec161a16ec8d7de0b3a5ca8fcad60"
     },
     {
       "section": "books",
       "collection": "quran/s008",
       "file": "results/books/quran/s008.jsonl",
-      "tasks": 1,
-      "sha256": "ff758a7fbe833a6381e9ec94277000972e3549a761599d1633947429419b9ebf"
+      "tasks": 5,
+      "sha256": "a23cc2d4d558501d1b52e1c23fe01024c829df7bfdf4867479989d61b0188101"
     },
     {
       "section": "books",
       "collection": "quran/s009",
       "file": "results/books/quran/s009.jsonl",
-      "tasks": 2,
-      "sha256": "78b82dc5bcb7036834e90d13c1e336bb059596882d1dc900e0a13f51a42c328b"
+      "tasks": 9,
+      "sha256": "90d94fe5d75577d3840705cb0f8047d9dfc3c460c63bb2276c9c32d7b664d6e7"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s010",
+      "file": "results/books/quran/s010.jsonl",
+      "tasks": 10,
+      "sha256": "1d60c58e08746d1e13bd49748554254bc37ed4ad5e838a6d0765b6a06ca66570"
     },
     {
       "section": "books",
       "collection": "quran/s011",
       "file": "results/books/quran/s011.jsonl",
+      "tasks": 11,
+      "sha256": "5a419e9927aed27d8ca3a664fd657d9ae84344baf821a0086f66c5f8690b047e"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s012",
+      "file": "results/books/quran/s012.jsonl",
+      "tasks": 5,
+      "sha256": "67be149ef1caa0adf9f277d6456342b9790a14bf5941e91fc7834cb879dbdd12"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s013",
+      "file": "results/books/quran/s013.jsonl",
       "tasks": 3,
-      "sha256": "e45480578affa346a7d4f9af12b8f3db530b86d0ab4868f920300644e790bff2"
+      "sha256": "93d704763dab65b2ae5e0aee883c4b9c6170280201d31e038910c6c121e748bd"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s014",
+      "file": "results/books/quran/s014.jsonl",
+      "tasks": 2,
+      "sha256": "03d4e06e2164f67b758fe5d70e12d383b5e475786ce7e64be0cd4eee5553a093"
     },
     {
       "section": "books",
       "collection": "quran/s015",
       "file": "results/books/quran/s015.jsonl",
-      "tasks": 3,
-      "sha256": "e8b188f96d9e51fbfb50f551db72c9701a98aea0dc21616e728e5fcc41385e09"
+      "tasks": 10,
+      "sha256": "8dc3fcb604eaea9dbea14ad082d2731bf9aae2a33753ded6230b6fecaa990201"
     },
     {
       "section": "books",
       "collection": "quran/s016",
       "file": "results/books/quran/s016.jsonl",
-      "tasks": 1,
-      "sha256": "44fcb43aeeb2ea64bab54e6e52e49875e234fcc75c9fc1c4f87b4309e281c0c0"
+      "tasks": 9,
+      "sha256": "04c033332ea8d1f7ebdfe5a10b243b487f8e62d2f04e6df2fb4961340f63f319"
     },
     {
       "section": "books",
       "collection": "quran/s017",
       "file": "results/books/quran/s017.jsonl",
-      "tasks": 3,
-      "sha256": "6e74e4230ae76adc64acbb98ea3c35cab266cc25c7c235baa14665f50b7db9b1"
+      "tasks": 6,
+      "sha256": "6152417068c06d89a3ed0e2bd0d0a06a78274106f97acaa6c086c919417d3c19"
     },
     {
       "section": "books",
       "collection": "quran/s018",
       "file": "results/books/quran/s018.jsonl",
-      "tasks": 2,
-      "sha256": "70bbed060200d23bb4ed58e2cf4b62eeb22860e35924d511eaf3b5be2cc015e7"
+      "tasks": 10,
+      "sha256": "a5d65cfaec2a1d30990efeef7bf3d7b982227a66b07190ff138b1c4f9421adfc"
     },
     {
       "section": "books",
       "collection": "quran/s019",
       "file": "results/books/quran/s019.jsonl",
-      "tasks": 1,
-      "sha256": "81f104b1b2d4769707c7b1e81976ce90ff2a133498f3e4cf99c0e142c17d7925"
+      "tasks": 7,
+      "sha256": "d7fef9b26f69ccff27a77fb95a320137df1f7e04853829b2421c862920ba4bc2"
     },
     {
       "section": "books",
       "collection": "quran/s020",
       "file": "results/books/quran/s020.jsonl",
-      "tasks": 2,
-      "sha256": "09670eb69db3e584e2f96e685ce9839d80ac519b7a507e13b31dedc92612cdf2"
+      "tasks": 12,
+      "sha256": "7ed00f99ff5e0190e87c69e74ce1953d46535076776928939d7f2693ee4059b3"
     },
     {
       "section": "books",
       "collection": "quran/s021",
       "file": "results/books/quran/s021.jsonl",
-      "tasks": 1,
-      "sha256": "27c6a242537203eab2fccaa544ed9d3847211260ee40c2fa05cb05c5a44fa668"
+      "tasks": 12,
+      "sha256": "7a4d64024d16b846a966e08a0c7939b5fa1e308db9e5cfe988ca5408f8aa2981"
     },
     {
       "section": "books",
       "collection": "quran/s022",
       "file": "results/books/quran/s022.jsonl",
-      "tasks": 2,
-      "sha256": "48a83e0e46298bdf73e84dc0cf897e56bfd7563cdfc9e97fcc481ab16ced71fe"
+      "tasks": 3,
+      "sha256": "26ff7e7280e15fd8dadec89789f175c94616bf39511f3dfe1d3d089bd81edd43"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s023",
+      "file": "results/books/quran/s023.jsonl",
+      "tasks": 3,
+      "sha256": "67ab61e604959517e8c558a7cf30f01b615cd3c18211e6607a72015c3281d316"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s024",
+      "file": "results/books/quran/s024.jsonl",
+      "tasks": 1,
+      "sha256": "86b4cb19ee786270564361b9715605e7e57294ead2e88981bca50b542721d8e0"
     },
     {
       "section": "books",
       "collection": "quran/s025",
       "file": "results/books/quran/s025.jsonl",
-      "tasks": 1,
-      "sha256": "9e9f61889de7efe8a740ed8675fb2f0f1c9b9fa3b2cf2a9edf4edbeb7aa7c3d1"
+      "tasks": 3,
+      "sha256": "0d58bbad2937cc4d9315182d3d3bda6340a0b0e3803a3d89eef1015e971df95d"
     },
     {
       "section": "books",
       "collection": "quran/s026",
       "file": "results/books/quran/s026.jsonl",
-      "tasks": 1,
-      "sha256": "1634a40cda8b8d28df088ed30c464dc63857df23e78318f7b4df67be8877213d"
+      "tasks": 13,
+      "sha256": "ef00c995f46263bfdb541b30d599f970550737324c159b6274c69d98f710ca9e"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s027",
+      "file": "results/books/quran/s027.jsonl",
+      "tasks": 5,
+      "sha256": "08c69d0b8ab6915fd1b32e1946f9f3d7b2dd698a4a6cd4d613eea03b5cf073cd"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s028",
+      "file": "results/books/quran/s028.jsonl",
+      "tasks": 3,
+      "sha256": "02a301cf0c4040540092628a5970930168c8110db410ef789196545cb00b183c"
     },
     {
       "section": "books",
       "collection": "quran/s029",
       "file": "results/books/quran/s029.jsonl",
-      "tasks": 1,
-      "sha256": "2bf3a2e1b1d895bdaecc4611a7e0b147e3a707ed4eb46f73f5e3d82af62008ff"
+      "tasks": 3,
+      "sha256": "c9743d3a5203998cb4cff408a266ecfd78a7b7ebb8cd3fbdc26decc6109aca36"
     },
     {
       "section": "books",
       "collection": "quran/s030",
       "file": "results/books/quran/s030.jsonl",
-      "tasks": 1,
-      "sha256": "44f20999afcaee9e3938857c17e737461e0005cce046b220819172ce1e72194c"
+      "tasks": 3,
+      "sha256": "e370cf4f84c9a0e573e3d9ed79b33aa8c0667f52b0944793cbba3ca0ce486691"
     },
     {
       "section": "books",
@@ -181,8 +244,22 @@
       "section": "books",
       "collection": "quran/s033",
       "file": "results/books/quran/s033.jsonl",
-      "tasks": 1,
-      "sha256": "29ca1c3dcbfad642952f610bd3b561092a9541cc6f7dc7d34f4c766ca7e9a91f"
+      "tasks": 6,
+      "sha256": "a5e0448b1c2d3487bb6ba77c313b8882b96ede269cd771beddf7edbfe4ab5a71"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s034",
+      "file": "results/books/quran/s034.jsonl",
+      "tasks": 5,
+      "sha256": "1a896d1fbe30f8de2a16451c65f9290f465892447bee2496fc8e2bff9b250226"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s035",
+      "file": "results/books/quran/s035.jsonl",
+      "tasks": 4,
+      "sha256": "2bd46f36947a71965af85e5b8e45434bd5fd515c08cd348443c904e4e688e94f"
     },
     {
       "section": "books",
@@ -193,108 +270,304 @@
     },
     {
       "section": "books",
+      "collection": "quran/s037",
+      "file": "results/books/quran/s037.jsonl",
+      "tasks": 4,
+      "sha256": "7822fd53d872537676fb612797ca58e106452c7d0bc78b7df538d47eb3516ee9"
+    },
+    {
+      "section": "books",
       "collection": "quran/s038",
       "file": "results/books/quran/s038.jsonl",
-      "tasks": 1,
-      "sha256": "92b0b28406f575e8ec5f8210c43c7fcd3a39a6c8f1feeb2e060735cc71031d63"
+      "tasks": 6,
+      "sha256": "16ca29e19b73998bda5a1fb0b8cc96cf77d3d2e00de50d07ef791e4f5180cae6"
     },
     {
       "section": "books",
       "collection": "quran/s039",
       "file": "results/books/quran/s039.jsonl",
-      "tasks": 1,
-      "sha256": "b7ce340e1e5ab1bcca40e4ea4f14a666e640023d265230bc911001f84ce1f2d7"
+      "tasks": 7,
+      "sha256": "dbd7031adff4db980ca0d7d65adeed37e5ce72b13adee7364c99d1cb87783804"
     },
     {
       "section": "books",
       "collection": "quran/s040",
       "file": "results/books/quran/s040.jsonl",
-      "tasks": 1,
-      "sha256": "3037aecad5112fd2181c1885d5b8973bbbd41927e55c18d86eebee3931282087"
+      "tasks": 9,
+      "sha256": "46b671cfa460994d2e95ec6a5394e81178f479e7a9d8558ff1d5a60ab2a48e7d"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s041",
+      "file": "results/books/quran/s041.jsonl",
+      "tasks": 3,
+      "sha256": "7bab992bd76e29fc755df446aa611275599c6af72430052c779ba7708ed86760"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s042",
+      "file": "results/books/quran/s042.jsonl",
+      "tasks": 4,
+      "sha256": "3a6c015e8fbcab6972c42e8bf570cf9ee1289854a8bc5db4e902bb8bc437a5a3"
     },
     {
       "section": "books",
       "collection": "quran/s043",
       "file": "results/books/quran/s043.jsonl",
-      "tasks": 1,
-      "sha256": "9d340710c875ec99f8e370f1198ca36a4b369c022877b10dd5b2ffc5c63e077e"
+      "tasks": 4,
+      "sha256": "3e38b4b4b0aea8718e10d4b05e2c5e605ff00f94f0f90640d9bf5527023d4b2f"
     },
     {
       "section": "books",
       "collection": "quran/s044",
       "file": "results/books/quran/s044.jsonl",
-      "tasks": 1,
-      "sha256": "0dd2b0dfefa9ac31c893560bae9610b8352367f6a595c1fe789ca777e235b60a"
+      "tasks": 4,
+      "sha256": "6fe591f2d2914cf1f2f63c74e4a8e0ca81b415cb5271890c7accb9f999c98fc7"
     },
     {
       "section": "books",
       "collection": "quran/s045",
       "file": "results/books/quran/s045.jsonl",
-      "tasks": 1,
-      "sha256": "f2bd97dd46df9edb07e528a80940fd2fb5e100c2338c92659150098da526343a"
+      "tasks": 4,
+      "sha256": "2b8dd9495fb25420da324fd2dd0ce50b2ff4c8be4670a1ba5c0861dbe5a70ab9"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s046",
+      "file": "results/books/quran/s046.jsonl",
+      "tasks": 3,
+      "sha256": "d2d1b61512114b1b1427b3400b56b94883c9cd4afa8e606bf17188545ed6ba90"
     },
     {
       "section": "books",
       "collection": "quran/s047",
       "file": "results/books/quran/s047.jsonl",
-      "tasks": 2,
-      "sha256": "9930fdee47f63274693b7d931b9f252b4f7d186cf6194a5af2749b16103a0ec6"
+      "tasks": 5,
+      "sha256": "ea5a68d27a13d790c61f8bb7176f8e5d1815e8d7098554cc5fe74ff7f7532698"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s048",
+      "file": "results/books/quran/s048.jsonl",
+      "tasks": 1,
+      "sha256": "124e8c65a3883c6522595264f01a51587bda73f59caa09fa24872d234a23dcaa"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s049",
+      "file": "results/books/quran/s049.jsonl",
+      "tasks": 1,
+      "sha256": "19a7590a18a2a47223feaa90ee017ec256f4dc78eabf0ee9f6a91229919ea0ea"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s051",
+      "file": "results/books/quran/s051.jsonl",
+      "tasks": 1,
+      "sha256": "1b984837298e0f58cdc04c40f37ba0a98d0c7de656ca8af339641941a348664e"
     },
     {
       "section": "books",
       "collection": "quran/s052",
       "file": "results/books/quran/s052.jsonl",
-      "tasks": 1,
-      "sha256": "5a33fb332047d18b3199446fc475a8308c95ebc837c12a4907ec871cb404aa7b"
+      "tasks": 2,
+      "sha256": "aeb01e64c3c8bdb9b2cbe2291826c51fb54b091fadf349fc3358ba52bbb518fd"
     },
     {
       "section": "books",
       "collection": "quran/s053",
       "file": "results/books/quran/s053.jsonl",
+      "tasks": 4,
+      "sha256": "3575f010a27f1f93ef16c29696045ec3c5cc36de21daaeca8b51ae5bc2edb232"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s054",
+      "file": "results/books/quran/s054.jsonl",
       "tasks": 1,
-      "sha256": "e34f29af0c07f28a7df0a6dc8093b2db9a3edc483d17f67603d95a0df38d7722"
+      "sha256": "1fea1617f744e0c1d8b099953f67abcda0d14e6dc96c4bfd55ee132873c7a4f6"
     },
     {
       "section": "books",
       "collection": "quran/s055",
       "file": "results/books/quran/s055.jsonl",
-      "tasks": 1,
-      "sha256": "ffb38a1ceff7e5ff1f5fd54f3d128c312e1a16d94e414452ac180ffe8e1f5c2b"
+      "tasks": 4,
+      "sha256": "c9c946e7cb7b97c5669a8410be23603041cfc2881deff71a759d3f084b792b23"
     },
     {
       "section": "books",
       "collection": "quran/s056",
       "file": "results/books/quran/s056.jsonl",
+      "tasks": 5,
+      "sha256": "a204caa7f206682fd8a7a58f9274d5d39a5f877f9a2aa7ea5a83a5aa8eebb943"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s057",
+      "file": "results/books/quran/s057.jsonl",
+      "tasks": 3,
+      "sha256": "e5e83f9c61aa6f94eb249df70781e91f307c4d1a10837649e6b5c6d22b336a5c"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s058",
+      "file": "results/books/quran/s058.jsonl",
       "tasks": 1,
-      "sha256": "d5af76890b0cbf599e1a7dcfec4fc87f93314d27018e443fe0e3e135d3ee8cb2"
+      "sha256": "be2b30a171eefe2a11a99fdccf92797edb2f7721af8dec62d42317a48d7d5d7e"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s059",
+      "file": "results/books/quran/s059.jsonl",
+      "tasks": 1,
+      "sha256": "cfd4135162c92d63f7a9acaf6cddf9ebc7fb5310cdc64bbf72eefbddb714d2a2"
     },
     {
       "section": "books",
       "collection": "quran/s062",
       "file": "results/books/quran/s062.jsonl",
+      "tasks": 2,
+      "sha256": "8fa37206d2a0d34832b60ef0c29b4fa9fd779d980f88b8d6144fa34d1b6c46b4"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s063",
+      "file": "results/books/quran/s063.jsonl",
       "tasks": 1,
-      "sha256": "7a02921f7dc64a54b9e4bd06a1fcb2da4ea98f5c0b17af9573703cbe3015b2a4"
+      "sha256": "f871e0859d333eb40035aa69c41437defe6a06d2cfe8e13f8baed77ae9ea83b0"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s064",
+      "file": "results/books/quran/s064.jsonl",
+      "tasks": 1,
+      "sha256": "801fa91201599b94581468c5226a9bc22ab8fe9adf81453ca4cbd5e9375570a3"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s066",
+      "file": "results/books/quran/s066.jsonl",
+      "tasks": 2,
+      "sha256": "77cf9c24b75d5f58a63b3cf3b95c6312d9dc2e5a30a599fb4346e81d9c17ccb5"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s067",
+      "file": "results/books/quran/s067.jsonl",
+      "tasks": 2,
+      "sha256": "8acee1532a22f60213eceababaed4e7664328fc4391a96e224bbfa3736095f2c"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s068",
+      "file": "results/books/quran/s068.jsonl",
+      "tasks": 1,
+      "sha256": "5040fe50c1d351035d0ac4dc774e3e10d5386656d16421e3ecc5c1db70a17c33"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s069",
+      "file": "results/books/quran/s069.jsonl",
+      "tasks": 1,
+      "sha256": "baf800bb5737e10c5e9969355cf1a6e899ddebf7beb24cbaecad80e7a033d622"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s070",
+      "file": "results/books/quran/s070.jsonl",
+      "tasks": 2,
+      "sha256": "0b6ed8b8dd2eb6b8342b5101f13d4f394c2f79b29f9b8fb483df1cac47d93216"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s071",
+      "file": "results/books/quran/s071.jsonl",
+      "tasks": 1,
+      "sha256": "25a2bd039342656324eb40737e3dee10f645c55e6793d3a9c4b2db36376d2886"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s072",
+      "file": "results/books/quran/s072.jsonl",
+      "tasks": 3,
+      "sha256": "8a478328f7a8bcf61bad9ec358ff1db0506dbfe1eae8b3db7a9acba02d5d89ae"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s073",
+      "file": "results/books/quran/s073.jsonl",
+      "tasks": 1,
+      "sha256": "a1183ec6b822331e957092e2d1da54f70deed597708d923c4248966bdd362741"
     },
     {
       "section": "books",
       "collection": "quran/s075",
       "file": "results/books/quran/s075.jsonl",
+      "tasks": 3,
+      "sha256": "71395f7c4f0cb8d805e6f4724260b18c62e64fc4b77d1dc2d4f2ee7129793b1b"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s077",
+      "file": "results/books/quran/s077.jsonl",
       "tasks": 1,
-      "sha256": "bd0e99a0e8f8657d19b8dbece7426c83fda2ae3b79fdf17322e2af03f50a6c1e"
+      "sha256": "b386f709fe2b6fd6624220e57485d9d3c1f98351b80b36367fc52e7a17d6a14a"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s078",
+      "file": "results/books/quran/s078.jsonl",
+      "tasks": 2,
+      "sha256": "b3549523970f1992d81c7f5d8febc65c90ca98598c62e1af26b489fd66c71bc7"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s079",
+      "file": "results/books/quran/s079.jsonl",
+      "tasks": 3,
+      "sha256": "b5e17be242fa47ac7bb72f236cb4894e429cd14761fea920d7d716b720b04e64"
     },
     {
       "section": "books",
       "collection": "quran/s080",
       "file": "results/books/quran/s080.jsonl",
-      "tasks": 1,
-      "sha256": "d2a07a82c9ae48143ea26ef2e7256f3f9c92bc962edd7cfa7ebe65012400b22c"
+      "tasks": 2,
+      "sha256": "180e0ea99b8ff6815dbfd6398bb679d109d981e20c0b108b5b440ce2fdfdd495"
     },
     {
       "section": "books",
       "collection": "quran/s084",
       "file": "results/books/quran/s084.jsonl",
+      "tasks": 2,
+      "sha256": "9d7b03d409107292120a1eddb89e457f61eb99e194a216afb0d69d2a41b3779b"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s086",
+      "file": "results/books/quran/s086.jsonl",
       "tasks": 1,
-      "sha256": "3f3eaaa7b47c5b4f831af3f6d67d641b8a3114961c12cd3ff32892b871904b6b"
+      "sha256": "2bdea99b5d027b585bcbe70e1726d9e16d153829d0e3021e63410cca53049c4f"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s089",
+      "file": "results/books/quran/s089.jsonl",
+      "tasks": 2,
+      "sha256": "9d5bad1a96bcc684cb290c035e7a13c0089946fe641f76877898703258b0e8bd"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s093",
+      "file": "results/books/quran/s093.jsonl",
+      "tasks": 1,
+      "sha256": "15b02139ab27dac443e33fa4db2bb96904980bae0063f672f4da9eac162dd50d"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s094",
+      "file": "results/books/quran/s094.jsonl",
+      "tasks": 1,
+      "sha256": "722c222b76006fb3af6c78a4670d51f9db0a7a4ad522fb142b46da273132bc11"
     },
     {
       "section": "books",
@@ -305,17 +578,94 @@
     },
     {
       "section": "books",
+      "collection": "quran/s098",
+      "file": "results/books/quran/s098.jsonl",
+      "tasks": 2,
+      "sha256": "e5e38905358dfba858787fd8a1e8374879daeac2d6f59815c016abe2fc94368a"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s104",
+      "file": "results/books/quran/s104.jsonl",
+      "tasks": 2,
+      "sha256": "6a6a346db466cb02d41364c8426da2143c1c6c100dd1b9cef0a3194e63580d46"
+    },
+    {
+      "section": "books",
       "collection": "quran/s107",
       "file": "results/books/quran/s107.jsonl",
       "tasks": 1,
       "sha256": "a09d827e7e6217721941de0b9deaba6f079310a8cc36130549f6a64ab61129a6"
     },
     {
+      "section": "books",
+      "collection": "quran/s110",
+      "file": "results/books/quran/s110.jsonl",
+      "tasks": 1,
+      "sha256": "2b38e8b8ce2ca28a6e320d64c833d8faed9ba259b36b01d3292a5268f8363126"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s111",
+      "file": "results/books/quran/s111.jsonl",
+      "tasks": 2,
+      "sha256": "6d773527c7d5bbd9643e847a64e614e1c0e0ad4ae2e0303637b7735607bfac09"
+    },
+    {
+      "section": "books",
+      "collection": "quran/s113",
+      "file": "results/books/quran/s113.jsonl",
+      "tasks": 1,
+      "sha256": "a7dd082dc19874bca59acd866290523cb61248120d0495446847e271ed90f4be"
+    },
+    {
       "section": "irab",
       "collection": "quran",
       "file": "results/irab/quran.jsonl",
-      "tasks": 2402,
-      "sha256": "8c0db8155c4697d3ec827297807a8675ef2421957e544a500efa4d5a50302ce7"
+      "tasks": 2407,
+      "sha256": "4f636dda7b61324b78869bee855f5df09ed24877f35f80df4e98de4f156c1134"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0207IbnZiyadFarra.LughatQuran.Sham19Y0014261",
+      "file": "results/qiraa/0207IbnZiyadFarra.LughatQuran.Sham19Y0014261.jsonl",
+      "tasks": 1,
+      "sha256": "058bb23321b408fe917b6a1eebc439e140b8291b92c1d5b66839bf653fbca8d1"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0207IbnZiyadFarra.MacaniQuran.Shamela0023634",
+      "file": "results/qiraa/0207IbnZiyadFarra.MacaniQuran.Shamela0023634.jsonl",
+      "tasks": 4,
+      "sha256": "c81078d38c0175e7e13065bd59d310923fcd48624c2484278a2f9178c3062af6"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0211CabdRazzaqSancani.Tafsir.JK000435",
+      "file": "results/qiraa/0211CabdRazzaqSancani.Tafsir.JK000435.jsonl",
+      "tasks": 1,
+      "sha256": "b6c921028c9be45f51d42a13741162d01701b82a0de5a6aee483098af513c910"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0310Tabari.JamicBayan.Shamela0007798",
+      "file": "results/qiraa/0310Tabari.JamicBayan.Shamela0007798.jsonl",
+      "tasks": 1,
+      "sha256": "0b1fafd3cb9ca1c73cdf597e754bd3966d896ac7f5bc34690464c9c2ad46b158"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0324IbnMujahid.SabcaFiQiraat.JK000912",
+      "file": "results/qiraa/0324IbnMujahid.SabcaFiQiraat.JK000912.jsonl",
+      "tasks": 3,
+      "sha256": "f5b1c19fa75c7c90582b610da5f742b75b98ce0bc27f42b91f6f73b4d4429334"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0328AbuBakrIbnAnbari.MudhakkarWaMuannath.Sham19Y0017819",
+      "file": "results/qiraa/0328AbuBakrIbnAnbari.MudhakkarWaMuannath.Sham19Y0017819.jsonl",
+      "tasks": 1,
+      "sha256": "4f1803e2397f2b6c1915da316feb71da72dedec1a0019635a75c0a444cf5d78b"
     },
     {
       "section": "qiraa",
@@ -326,38 +676,136 @@
     },
     {
       "section": "qiraa",
+      "collection": "0338AbuJacfarNahhas.IcrabQuran.JK001417",
+      "file": "results/qiraa/0338AbuJacfarNahhas.IcrabQuran.JK001417.jsonl",
+      "tasks": 4,
+      "sha256": "b50ec81331be169e6f2c089fdeebd891875a6d7ccf9d59e3e2fe7683785f57a8"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0338AbuJacfarNahhas.QatcWaItinaf.Sham19Y0020966",
+      "file": "results/qiraa/0338AbuJacfarNahhas.QatcWaItinaf.Sham19Y0020966.jsonl",
+      "tasks": 1,
+      "sha256": "32ecf668b1918b5ef465fd5cddf6113b77cc916b9fe55dd1bc35485deb8d4f2d"
+    },
+    {
+      "section": "qiraa",
       "collection": "0360Tabarani.Tafsir.ShamAY0033108",
       "file": "results/qiraa/0360Tabarani.Tafsir.ShamAY0033108.jsonl",
-      "tasks": 2,
-      "sha256": "24501ac3bbb63fe7c75b4c13a47dbcf0f23558a35e5afca96ddbf8abaf54c70b"
+      "tasks": 7,
+      "sha256": "6ce415fa3f24e2c07c3590330c12b13f37836146ea1f17697541eaa0247d0124"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0360Tabarani.TafsirKabir.Tafsir02091",
+      "file": "results/qiraa/0360Tabarani.TafsirKabir.Tafsir02091.jsonl",
+      "tasks": 3,
+      "sha256": "50452eb2add0b2f47648edca84c9c636257d8becb3925a3916a5c5e57c7f6795"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0370AbuMansurAzhari.MacaniQiraat.Shamela0008229",
+      "file": "results/qiraa/0370AbuMansurAzhari.MacaniQiraat.Shamela0008229.jsonl",
+      "tasks": 1,
+      "sha256": "01638dc632ee57f10c4f1f5d714c22395755b8fafb52cc50025a8fb2e21069e6"
     },
     {
       "section": "qiraa",
       "collection": "0373AbuLaythSamarqandi.BahrCulum.Tafsir02011",
       "file": "results/qiraa/0373AbuLaythSamarqandi.BahrCulum.Tafsir02011.jsonl",
-      "tasks": 1,
-      "sha256": "f672766cb5cbdc00b644779fc78c0f18853a519a4ecbab77c443e5a9cc9ab503"
+      "tasks": 4,
+      "sha256": "54454724949f6457933087489b302a61a8265ca31c5b6febd3bc57e6ed169a82"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101",
+      "file": "results/qiraa/0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101.jsonl",
+      "tasks": 7,
+      "sha256": "000fc795ab6cea4c296aa0b3d88f8f6e0d0b8a573b61d08c05048595e06cc4a0"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104",
+      "file": "results/qiraa/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104.jsonl",
+      "tasks": 4,
+      "sha256": "e413167775a601d5a210d3d7092f804d5e1c9d52e0eb54bf98c4ac86661ff1ad"
     },
     {
       "section": "qiraa",
       "collection": "0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660",
       "file": "results/qiraa/0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660.jsonl",
+      "tasks": 2,
+      "sha256": "67b1e6df45aacc168af4610343403eada98d3da91d7afed172ce1095a08fc9c8"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0403IbnZanjala.HujjatQiraat.JK000875",
+      "file": "results/qiraa/0403IbnZanjala.HujjatQiraat.JK000875.jsonl",
       "tasks": 1,
-      "sha256": "2a891de97953e16a74f72dc0acd75fe3cd167ef7d497ac3a88da802358f0a17d"
+      "sha256": "485de826f7692729d5f02fca68e2a9c9d87f76327bf49eda0ac34d104e63221c"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578",
+      "file": "results/qiraa/0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578.jsonl",
+      "tasks": 3,
+      "sha256": "4c8a321f138b39fab14b86478373c9ebdd1ff96369b60b375aba7310f77ea35e"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593",
+      "file": "results/qiraa/0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593.jsonl",
+      "tasks": 1,
+      "sha256": "dc5504515720b550d06b52e230e01fc81310cc6c6035ed552d3071ccd2a9c74d"
     },
     {
       "section": "qiraa",
       "collection": "0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649",
       "file": "results/qiraa/0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649.jsonl",
+      "tasks": 7,
+      "sha256": "36b78d41d95c032db344991878806b675320997ce67d04303592a6ded1829e86"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438",
+      "file": "results/qiraa/0444AbuCamrDani.MuhkamFiNaqtMasahif.JK000438.jsonl",
       "tasks": 1,
-      "sha256": "2e0d14b93eaf4bd4e68f03f7aa9a7d47202381e8697bca0c0ccc23e295271f8a"
+      "sha256": "4a66acaee3f0cadcd394bf042ea2102e9587a4b186a5ca6732fa3ff13eb87ebd"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0450AbuHasanMawardi.NukatWaCuyun.JK009396",
+      "file": "results/qiraa/0450AbuHasanMawardi.NukatWaCuyun.JK009396.jsonl",
+      "tasks": 2,
+      "sha256": "b0e736d91af884e3ffafda201b152daaec491efae49a9f432426583730c835c9"
     },
     {
       "section": "qiraa",
       "collection": "0458IbnSidaMursi.IcrabQuran.ShamAY0036821",
       "file": "results/qiraa/0458IbnSidaMursi.IcrabQuran.ShamAY0036821.jsonl",
+      "tasks": 3,
+      "sha256": "b3f3bfae884d34e09398fd22dadc3b6ecce3a765af86a7b6449a0b23bf63ecaf"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231",
+      "file": "results/qiraa/0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231.jsonl",
       "tasks": 1,
-      "sha256": "95d718e8cf3bc4bd37497ed4ef6ee92f48a6b07af9158a89c5d1fd531b1a3353"
+      "sha256": "4a1dfa7075c4039dab324992cb13fdec23aa52236a34ff6edbbebe0332984310"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0468IbnAhmadWahidiNaysaburi.WasitFiTafsir.Shamela0021821",
+      "file": "results/qiraa/0468IbnAhmadWahidiNaysaburi.WasitFiTafsir.Shamela0021821.jsonl",
+      "tasks": 2,
+      "sha256": "3fc6f3a843e2cb008bd9e6ecd4a8f708b278e403ca874eec21be9408e09564f8"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0479IbnFaddalQayruwani.NukatFiQuran.Shamela0009066",
+      "file": "results/qiraa/0479IbnFaddalQayruwani.NukatFiQuran.Shamela0009066.jsonl",
+      "tasks": 2,
+      "sha256": "a381d11048e48cac1fe3b2c00974cada13807c6fcaf65055b021c6c28b7db80b"
     },
     {
       "section": "qiraa",
@@ -368,17 +816,52 @@
     },
     {
       "section": "qiraa",
+      "collection": "0510IbnMascudBaghawi.Tafsir.Shamela0000041",
+      "file": "results/qiraa/0510IbnMascudBaghawi.Tafsir.Shamela0000041.jsonl",
+      "tasks": 2,
+      "sha256": "0ba82cfc060b11c536573842c80b389033c562b60cc97e121461b880dc71f8d1"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0535QawwamSunna.IcrabQuran.Shamela0036506",
+      "file": "results/qiraa/0535QawwamSunna.IcrabQuran.Shamela0036506.jsonl",
+      "tasks": 1,
+      "sha256": "8b2d26317b70e87cbac8d1b3919bc3a4be4b27f9d9acc2aa66b5eee5adfefc3d"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0540IbnBadhish.IqnacFiQiraat.Shamela0010017",
+      "file": "results/qiraa/0540IbnBadhish.IqnacFiQiraat.Shamela0010017.jsonl",
+      "tasks": 1,
+      "sha256": "624a5a899e5af6d025f4b091eb9e4082696b55abcb89d47d775beb34a8cd30a8"
+    },
+    {
+      "section": "qiraa",
       "collection": "0541IbnCatiyyaAndalusi.MuharrarWajiz.Shamela0023632",
       "file": "results/qiraa/0541IbnCatiyyaAndalusi.MuharrarWajiz.Shamela0023632.jsonl",
-      "tasks": 2,
-      "sha256": "5c01f886db8e141d8e0a8ae82992b8e83826079be56c538819fa50a7c355591e"
+      "tasks": 14,
+      "sha256": "b93b574a793853d19eb15f5d3e315601094e98a41873700ddd19507aee70c8d4"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0573NashwanHimyari.ShamsCulum.Shamela0023358",
+      "file": "results/qiraa/0573NashwanHimyari.ShamsCulum.Shamela0023358.jsonl",
+      "tasks": 1,
+      "sha256": "734c5f394f2e2441ccb65269b02fc1d0ac3b24e7b918f0a79b7af6e00338a366"
     },
     {
       "section": "qiraa",
       "collection": "0597IbnJawzi.ZadMasir.JK000791",
       "file": "results/qiraa/0597IbnJawzi.ZadMasir.JK000791.jsonl",
-      "tasks": 2,
-      "sha256": "8ec72626f6bed4595a3ddd7566cda5f29c3450934f7d2b780a8e98462aa32121"
+      "tasks": 11,
+      "sha256": "97ce1b88b44bd110fddaa5a74d701e2f5d6f347f8a848dac5ddc7ae305da0827"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0639IbnKhabbaz.TawjihLumac.Sham19Y0018273",
+      "file": "results/qiraa/0639IbnKhabbaz.TawjihLumac.Sham19Y0018273.jsonl",
+      "tasks": 1,
+      "sha256": "4a29495f28935275d275f2d76b8b93c4c0874d34af278e259f14843c31420b1a"
     },
     {
       "section": "qiraa",
@@ -389,10 +872,31 @@
     },
     {
       "section": "qiraa",
+      "collection": "0643MuntajibHamadhani.FaridFiIcrab.Sham19Y0147312",
+      "file": "results/qiraa/0643MuntajibHamadhani.FaridFiIcrab.Sham19Y0147312.jsonl",
+      "tasks": 1,
+      "sha256": "6000f8021c0a2cc08d9fea55ac84d0b78483d29f34acc94b2cf34c22e5bdac50"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0665AbuShama.IbrazMacani.JK001292",
+      "file": "results/qiraa/0665AbuShama.IbrazMacani.JK001292.jsonl",
+      "tasks": 4,
+      "sha256": "93daa82d5e2f9d352397307123db9edb8c3204d9726934659f4354f77e66cfcf"
+    },
+    {
+      "section": "qiraa",
       "collection": "0671AbuCabdAllahQurtubi.JamicLiAhkamQuran.Tafsir01005",
       "file": "results/qiraa/0671AbuCabdAllahQurtubi.JamicLiAhkamQuran.Tafsir01005.jsonl",
+      "tasks": 5,
+      "sha256": "f099897739419725e93f3c5dd8349272e2df716a596b09b9555892f0d4c081f4"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0685NasirDinBaydawi.AnwarTanzil.Tafsir01006",
+      "file": "results/qiraa/0685NasirDinBaydawi.AnwarTanzil.Tafsir01006.jsonl",
       "tasks": 1,
-      "sha256": "fe45d7398447d4479f15bb0c2098c3a8ed4d00dea8cdd90e8424cc9f84782acf"
+      "sha256": "22a49af4c400d26777f0e739d0f7635b997a17a7d42a943820fb1830ea46480d"
     },
     {
       "section": "qiraa",
@@ -410,136 +914,437 @@
     },
     {
       "section": "qiraa",
+      "collection": "0711IbnManzurIfriqi.LisanCarab.Shamela0001687",
+      "file": "results/qiraa/0711IbnManzurIfriqi.LisanCarab.Shamela0001687.jsonl",
+      "tasks": 3,
+      "sha256": "71b990efff7b1b88667c0aa111cb43a30ff20974924dc7a286da793dd2916af7"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864",
+      "file": "results/qiraa/0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864.jsonl",
+      "tasks": 1,
+      "sha256": "eca2211c44cdae0728d8f60efd325a1d26036b4bafe7c5692627e148fc6ec369"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0745AbuHayyanGharnati.TafsirBahrMuhit.Shamela0023591",
+      "file": "results/qiraa/0745AbuHayyanGharnati.TafsirBahrMuhit.Shamela0023591.jsonl",
+      "tasks": 25,
+      "sha256": "8f4dc3e1b0d49c8439826f3d4f3384606351e07a7610ca3239b8f524c78eb118"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090",
+      "file": "results/qiraa/0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090.jsonl",
+      "tasks": 2,
+      "sha256": "6eb97b4ea03969736864592e8b12ee4751c8812c179fb1848a300d26f96fcba4"
+    },
+    {
+      "section": "qiraa",
       "collection": "0756IbnYusufSaminHalabi.DurrMasun.Tafsir02079",
       "file": "results/qiraa/0756IbnYusufSaminHalabi.DurrMasun.Tafsir02079.jsonl",
+      "tasks": 8,
+      "sha256": "64951ffaa6ef56e6d6e80b4c95a346acc7ad4e3290189b661c8e1f70751ca1c1"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0769IbnCaqilBahaDinMisri.Musacid.Sham19Y0133358",
+      "file": "results/qiraa/0769IbnCaqilBahaDinMisri.Musacid.Sham19Y0133358.jsonl",
       "tasks": 1,
-      "sha256": "7734260b3bdf8b1e37e53ad2bd43e1e5dd49330e7b50ace3bb27157fd4649f3c"
+      "sha256": "250650e718cb1f366a8d52a8525affc85696b2573e66b14c3115b911e0255ad9"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0778NazirJaysh.TamhidQawacid.Sham19Y0016826",
+      "file": "results/qiraa/0778NazirJaysh.TamhidQawacid.Sham19Y0016826.jsonl",
+      "tasks": 1,
+      "sha256": "f0eeebc860b09f4777aa44f4c237e9de47d80892ae158da4595d59fc092cecdd"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562",
+      "file": "results/qiraa/0790IbnMusaGharnatiShatibi.SharhAlfiyyatIbnMalik.Sham19Y0020562.jsonl",
+      "tasks": 1,
+      "sha256": "dcf0167fea361bf1441f78555ed222c44e655fe4f89060864ed69978607d222f"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0827BadrDinDamaminiMakhzumi.TacliqFaraid.Sham19Y0020985",
+      "file": "results/qiraa/0827BadrDinDamaminiMakhzumi.TacliqFaraid.Sham19Y0020985.jsonl",
+      "tasks": 1,
+      "sha256": "6f6490fa09cb77305401809bd6d30dac45a109a98df13b00bddffe53edc7959a"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0833IbnJazari.MunjidMuqriyyin.Shamela0008677",
+      "file": "results/qiraa/0833IbnJazari.MunjidMuqriyyin.Shamela0008677.jsonl",
+      "tasks": 1,
+      "sha256": "772090b231080ee7054adba44c72394b7a179ab4625089c9a644b0514ad86dfe"
     },
     {
       "section": "qiraa",
       "collection": "0833IbnJazari.Nashr.Shamela0022642",
       "file": "results/qiraa/0833IbnJazari.Nashr.Shamela0022642.jsonl",
+      "tasks": 4,
+      "sha256": "c9665e2d81dc665c242b8995dde48dbfa277e5ce1f88ad6558278017b40d5df4"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0833IbnJazari.TahbirTaysir.JK009168",
+      "file": "results/qiraa/0833IbnJazari.TahbirTaysir.JK009168.jsonl",
       "tasks": 1,
-      "sha256": "f9be68fc6637c91c351ea2ffaf56f35a63c909f3506a869832f933c021ff2961"
+      "sha256": "7e943d9063dfdd28f4d4261a2f2f62275dee793f149e415b20b679bd5a143101"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596",
+      "file": "results/qiraa/0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596.jsonl",
+      "tasks": 2,
+      "sha256": "ce85479280d7b703c63b86a2af2ebd097644391af9ec5fb9a201f871f6ba822c"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0873AbuZaydThacalibi.JawahirHisan.Sham19Y0023618",
+      "file": "results/qiraa/0873AbuZaydThacalibi.JawahirHisan.Sham19Y0023618.jsonl",
+      "tasks": 1,
+      "sha256": "11a7fb317465b736d7184cb0b7ee265749500664fa42c72610b3870441088abf"
     },
     {
       "section": "qiraa",
       "collection": "0880IbnCadilHanbali.LubabFiCulumKitab.JK009266",
       "file": "results/qiraa/0880IbnCadilHanbali.LubabFiCulumKitab.JK009266.jsonl",
-      "tasks": 1,
-      "sha256": "7b5b192d83f1e80f1e1204ffa93f30d6d33dfc32a6237a3c49e41e0ef2403ac0"
+      "tasks": 10,
+      "sha256": "033349077e51a986c0ca4a312567f7c78cdb0f31eaad3cac1b3dfc0bcc963312"
     },
     {
       "section": "qiraa",
       "collection": "0885BurhanDinBiqaci.NazmDurar.JK009270",
       "file": "results/qiraa/0885BurhanDinBiqaci.NazmDurar.JK009270.jsonl",
+      "tasks": 6,
+      "sha256": "1b1786b3412267118870af092b75d40158b40ed1d74fbeb001bbd30f2885e104"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0893IbnIsmacilShihabDinKurani.GhayatAmani.Shamela0095562",
+      "file": "results/qiraa/0893IbnIsmacilShihabDinKurani.GhayatAmani.Shamela0095562.jsonl",
       "tasks": 1,
-      "sha256": "4838a73e7a20deca99e182409f7361c4b22db5ed9190575515c809154cb9f514"
+      "sha256": "1d13ce8880ef3dae9a0fb4fbd902254b4345bf79350a17c43f1d046d0587ef29"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0899Rajraji.TanbihCatshan.ShamAY0036836",
+      "file": "results/qiraa/0899Rajraji.TanbihCatshan.ShamAY0036836.jsonl",
+      "tasks": 1,
+      "sha256": "943ed3eda021ae88a76d990726f5c4e68f0e13a1d6a9e358a2c19e83872ce412"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0905IbnCabdRahmanIjiShafici.Tafsir.Shamela0029743",
+      "file": "results/qiraa/0905IbnCabdRahmanIjiShafici.Tafsir.Shamela0029743.jsonl",
+      "tasks": 1,
+      "sha256": "81cfab7616f75a0dff423f66a17deafe8dd96b1bfd80eaca79f89d063bd4df37"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0926ZakariyyaAnsari.MaqsidLiTalkhis.JK009295",
+      "file": "results/qiraa/0926ZakariyyaAnsari.MaqsidLiTalkhis.JK009295.jsonl",
+      "tasks": 1,
+      "sha256": "a5bb0e086b2756d6811b5af57f0c4bf1f4919bf58e9887ac6831a1ddb1959822"
     },
     {
       "section": "qiraa",
       "collection": "0928MujirDinCulaymi.FathRahman.Sham19Y0014404",
       "file": "results/qiraa/0928MujirDinCulaymi.FathRahman.Sham19Y0014404.jsonl",
-      "tasks": 1,
-      "sha256": "28d51ae27562c5d8129b254a2c634c6372a6bd97e618b5b27f2186641d97229c"
+      "tasks": 10,
+      "sha256": "98204844c1f8ca537d73879ea81d2dda7738f97fb0d6479033a67f288a8d7cea"
     },
     {
       "section": "qiraa",
       "collection": "0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080",
       "file": "results/qiraa/0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080.jsonl",
-      "tasks": 1,
-      "sha256": "dca983590f5508ef880eba51aed5f03428320d07fc56c701bafeb1277fd8dc25"
+      "tasks": 3,
+      "sha256": "fd212c524758759bee02f6676f6e3a92ed12907b937b3afa08d4f6886a9f9d79"
     },
     {
       "section": "qiraa",
       "collection": "0977KhatibShirbini.SirajMunir.Shamela0001466",
       "file": "results/qiraa/0977KhatibShirbini.SirajMunir.Shamela0001466.jsonl",
+      "tasks": 7,
+      "sha256": "2856154335540dfcd9b37c0b860ef64fd92d6bbb1ae0016e9ce1c76a6b8226f5"
+    },
+    {
+      "section": "qiraa",
+      "collection": "0982IbnMuhammadAbuSucud.IrshadCaqlSalim.JK000458",
+      "file": "results/qiraa/0982IbnMuhammadAbuSucud.IrshadCaqlSalim.JK000458.jsonl",
       "tasks": 2,
-      "sha256": "631ec352018e2665d6e6027352cdc8704a0c67aa15a48c75f3d50b7ea495f5cf"
+      "sha256": "97cd4d8dc8952a2c3ff13f6fe10d625e5a8bfaf5656ab8fb71cd2133a3661b32"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1069ShihabDinKhafaji.HashiyaCalaTafsirBaydawi.Shamela0001535",
+      "file": "results/qiraa/1069ShihabDinKhafaji.HashiyaCalaTafsirBaydawi.Shamela0001535.jsonl",
+      "tasks": 2,
+      "sha256": "176ccae0c368505e4ace3137c31ee2004048f53a8c5053aadb4e7d5f297171f3"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496",
+      "file": "results/qiraa/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496.jsonl",
+      "tasks": 4,
+      "sha256": "17388b6fb55475b08e375ebff42e68f8c15613ac0eadd72fe659c7619efaa729"
     },
     {
       "section": "qiraa",
       "collection": "1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080",
       "file": "results/qiraa/1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080.jsonl",
+      "tasks": 3,
+      "sha256": "ccc5114e53eb72ffdd587b1219aba60665b3aedf3de90f0d6f6619216b39163d"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083",
+      "file": "results/qiraa/1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083.jsonl",
+      "tasks": 3,
+      "sha256": "a67acf33107106e1724474dd00ced098653996a4119ba8e86de8d2d9b1130ac0"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059",
+      "file": "results/qiraa/1127IsmacilHaqqiBurusawi.RuhBayan.ShamAY0034059.jsonl",
       "tasks": 1,
-      "sha256": "82f1a19f56ed02713f7cce0616a93c5adda0b2c3ed59d4d2f694a5d48499c03a"
+      "sha256": "7702c0a09137e51be0547aea217cc0f5a36736759dfbe9e510933e0cc3f02c47"
     },
     {
       "section": "qiraa",
       "collection": "1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766",
       "file": "results/qiraa/1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766.jsonl",
-      "tasks": 2,
-      "sha256": "4233123442d47f2135cf14d392d722b12a31142d133458eebb8958fd2eff7a02"
+      "tasks": 3,
+      "sha256": "963f3bdda9e80362a797b8553ad865f71e4acdcfdc73a078547861b164ae57f2"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096",
+      "file": "results/qiraa/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096.jsonl",
+      "tasks": 1,
+      "sha256": "c7326ea73294a89df80321371b736db642e6fc478b7c7f28974be594d6853696"
     },
     {
       "section": "qiraa",
       "collection": "1255Shawkani.FathQadir.JK000465",
       "file": "results/qiraa/1255Shawkani.FathQadir.JK000465.jsonl",
-      "tasks": 1,
-      "sha256": "ae4d1e8a75753b889e7e1d076c4d445bee96c7969be3767c983bd7b2ab377f34"
+      "tasks": 7,
+      "sha256": "d26668576db47c2d56abe54977d0e46a2443007d9a372b4db24ddd616b709ff6"
     },
     {
       "section": "qiraa",
       "collection": "1270ShihabDinAlusi.RuhMacani.JK000906",
       "file": "results/qiraa/1270ShihabDinAlusi.RuhMacani.JK000906.jsonl",
-      "tasks": 1,
-      "sha256": "630addb9478d9e3f4ad7244dbe4d28b441243b0585a267bcd417c67779d0277a"
+      "tasks": 21,
+      "sha256": "f78a1ff3032fad675ffe217fd258d138808c98d2c351c0ecb9fbe383f11fa293"
     },
     {
       "section": "qiraa",
       "collection": "1307Qannawji.FathBayan.Shamela0037458",
       "file": "results/qiraa/1307Qannawji.FathBayan.Shamela0037458.jsonl",
+      "tasks": 4,
+      "sha256": "26c73f8191eb8382ca936825e03615227bbe7c9eaadd04fec6c0e5d8d7b409e7"
+    },
+    {
+      "section": "qiraa",
+      "collection": "1316IbnCumarBantaniJawi.MarahLabid.Shamela0022769",
+      "file": "results/qiraa/1316IbnCumarBantaniJawi.MarahLabid.Shamela0022769.jsonl",
       "tasks": 1,
-      "sha256": "dc76aab443b02a2c2d5c8fa06979e75dc4240173039472d4c73e1af5e0ab0cc3"
+      "sha256": "2721c1f4dc5e7611f36f3262b806ce1bf592ee7bd0ffa3ff2aba325ee96ef88e"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0104MujahidIbnJabr.Tafsir.JK000459",
+      "file": "results/tafsir/0104MujahidIbnJabr.Tafsir.JK000459.jsonl",
+      "tasks": 2,
+      "sha256": "6dba6c0620bf2c4a05aaa86c236dcd6db08c5f32daecd3699aa874a4fcffbe79"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0200YahyaIbnSallam.Tafsir.Shamela0012851",
+      "file": "results/tafsir/0200YahyaIbnSallam.Tafsir.Shamela0012851.jsonl",
+      "tasks": 2,
+      "sha256": "95ef7e10acb304165a0e324519b353399979a6f3ddea2a3f58190c7b12452d7f"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0204Shafici.TafsirShafici.Shamela0009182",
+      "file": "results/tafsir/0204Shafici.TafsirShafici.Shamela0009182.jsonl",
+      "tasks": 1,
+      "sha256": "10fb3a5be5c6108595bc6f11c204de97167a050196b67fe458d0778c5d2a405e"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0207IbnZiyadFarra.MacaniQuran.Shamela0023634",
+      "file": "results/tafsir/0207IbnZiyadFarra.MacaniQuran.Shamela0023634.jsonl",
+      "tasks": 1,
+      "sha256": "68ea80a056d9557a8d0bced24c8c6b67c941a4f3bed1008c0e57673fab68094d"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0211CabdRazzaqSancani.Tafsir.JK000435",
+      "file": "results/tafsir/0211CabdRazzaqSancani.Tafsir.JK000435.jsonl",
+      "tasks": 6,
+      "sha256": "640ae97d190158ef9b34161f98d71999fcb5586b93b31b964af132a63990ad13"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0224QasimIbnSallam.FadailQuran.Shamela0012524",
+      "file": "results/tafsir/0224QasimIbnSallam.FadailQuran.Shamela0012524.jsonl",
+      "tasks": 2,
+      "sha256": "a874f6160a947239f72b53adbac4cbd8c0fe228b370e5c92e580d7d70d8492e7"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0301AbuBakrFaryabi.FadailQuran.JK011564",
+      "file": "results/tafsir/0301AbuBakrFaryabi.FadailQuran.JK011564.jsonl",
+      "tasks": 1,
+      "sha256": "819c4853ee2cb9463e2f23a23c9ebd32aae8c6182908a3ee07da72254b021063"
     },
     {
       "section": "tafsir",
       "collection": "0310Tabari.JamicBayan.Shamela0007798",
       "file": "results/tafsir/0310Tabari.JamicBayan.Shamela0007798.jsonl",
-      "tasks": 10,
-      "sha256": "6affed42b81a5bfa533bc1d56da979fda22321eb56cf42647f81e974ad5b564c"
+      "tasks": 44,
+      "sha256": "c3f2364fcb28ae5b87e099b2590a9be5c4204fa3442a0edd825543c58c459ddb"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0321Tahawi.AhkamQuran.Shamela0010765",
+      "file": "results/tafsir/0321Tahawi.AhkamQuran.Shamela0010765.jsonl",
+      "tasks": 4,
+      "sha256": "0d45c6e14d226889becdfe2bec09606b850edbb1f584ac4cc42bbe8bfbbbae10"
     },
     {
       "section": "tafsir",
       "collection": "0327IbnAbiHatimRazi.Tafsir.JK006474",
       "file": "results/tafsir/0327IbnAbiHatimRazi.Tafsir.JK006474.jsonl",
-      "tasks": 2,
-      "sha256": "e9b7528f5c83f29c7c95111ad63a4809eee35619c76f5b883d781308c4c56b33"
+      "tasks": 13,
+      "sha256": "869f7479bb45c9a7bf082aa8d381810977d74a8b73a33ee1a50f65a252845cad"
     },
     {
       "section": "tafsir",
       "collection": "0360Tabarani.Tafsir.ShamAY0033108",
       "file": "results/tafsir/0360Tabarani.Tafsir.ShamAY0033108.jsonl",
-      "tasks": 1,
-      "sha256": "5f4f4146ea1235b06f0eb55f84756ae4cb81935a993c75b384eb607900f69761"
+      "tasks": 5,
+      "sha256": "fd9b68559a5c27e8b0f8adfc9215d5e37bcc6b9437c088b95555c2438a273958"
     },
     {
       "section": "tafsir",
       "collection": "0360Tabarani.TafsirKabir.Tafsir02091",
       "file": "results/tafsir/0360Tabarani.TafsirKabir.Tafsir02091.jsonl",
+      "tasks": 7,
+      "sha256": "7673b6935f5722f93746983254abbab95c7f4531e3eedb27a742f52fcefcbdcc"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0370IbnCaliJassas.AhkamQuran.JK000871",
+      "file": "results/tafsir/0370IbnCaliJassas.AhkamQuran.JK000871.jsonl",
       "tasks": 1,
-      "sha256": "9059c4d001104cba0eb62af5889cf9ea1e8643f6784aca957846b7244dc51299"
+      "sha256": "8b17ad408b35299ee7aa5e0629d03e2aec36bc7e480dcecaaa4e83b9d99f5e7c"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0373AbuLaythSamarqandi.BahrCulum.Tafsir02011",
+      "file": "results/tafsir/0373AbuLaythSamarqandi.BahrCulum.Tafsir02011.jsonl",
+      "tasks": 2,
+      "sha256": "01a338875f798bfda1604aa36cb3732b8b4d7f14d58bad00bc0589870cc091eb"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0399IbnAbiZamanaynIlbiri.Tafsir.Tafsir02104",
+      "file": "results/tafsir/0399IbnAbiZamanaynIlbiri.Tafsir.Tafsir02104.jsonl",
+      "tasks": 1,
+      "sha256": "e1957da7808da18056d31db0fa68c56070186dc3d05a1c205ad44b2b268a7c59"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0401AbuCubaydHarawi.Gharibayn.Sham19Y0016782",
+      "file": "results/tafsir/0401AbuCubaydHarawi.Gharibayn.Sham19Y0016782.jsonl",
+      "tasks": 2,
+      "sha256": "85b342cf62a67f0a2565733a037abda88d406a52c035527ff0c110de874c88bd"
     },
     {
       "section": "tafsir",
       "collection": "0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593",
       "file": "results/tafsir/0437MakkiIbnHammushQaysi.Hidaya.Shamela0022593.jsonl",
+      "tasks": 5,
+      "sha256": "ae1049cf628eed25ef5f7faad9d0a037bd6656ccadb81335f5aa46956272372d"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0450AbuHasanMawardi.NukatWaCuyun.JK009396",
+      "file": "results/tafsir/0450AbuHasanMawardi.NukatWaCuyun.JK009396.jsonl",
+      "tasks": 4,
+      "sha256": "4642b8e63ece566995f0441f6fe693f6a1d6cb547cb98f5f7a5eb48af0cad06f"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0468IbnAhmadWahidiNaysaburi.AsbabNuzul.Shamela0011314",
+      "file": "results/tafsir/0468IbnAhmadWahidiNaysaburi.AsbabNuzul.Shamela0011314.jsonl",
       "tasks": 2,
-      "sha256": "67893a92d3315a4ca1ef2e3dc295237075cf89efb9ac915f30062ca5bc4f27b7"
+      "sha256": "8ff2685ed2963639481a5733a8bc6188c6deaace11ec52199d72b807cbea69b1"
     },
     {
       "section": "tafsir",
       "collection": "0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231",
       "file": "results/tafsir/0468IbnAhmadWahidiNaysaburi.TafsirBasit.Sham19Y0013231.jsonl",
-      "tasks": 4,
-      "sha256": "a0cdd47017d9920db31806614ed62d78684d924f0c5e731c8c2665b12b848bfd"
+      "tasks": 24,
+      "sha256": "9ea0b0674331b4ca1eca346fed90e9e7e847290aac45514fb072d8178f151bc9"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0468IbnAhmadWahidiNaysaburi.WasitFiTafsir.Shamela0021821",
+      "file": "results/tafsir/0468IbnAhmadWahidiNaysaburi.WasitFiTafsir.Shamela0021821.jsonl",
+      "tasks": 2,
+      "sha256": "5b65aa3c51eb01fe1a66f93b8e2421add98e7615dbb5ae9a4657804391f0e8c9"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0471CabdQahirJurjani.DarjDurar.Sham19Y0122173",
+      "file": "results/tafsir/0471CabdQahirJurjani.DarjDurar.Sham19Y0122173.jsonl",
+      "tasks": 1,
+      "sha256": "dd8ad64aa4b1a472fb54589c21e0083076985a7d4d7ed22063921bf5f03bb683"
     },
     {
       "section": "tafsir",
       "collection": "0489IbnMuhammadSamcani.TafsirQuran.JK006476",
       "file": "results/tafsir/0489IbnMuhammadSamcani.TafsirQuran.JK006476.jsonl",
+      "tasks": 5,
+      "sha256": "82b4cc0852893b43926105d9d2e91406f406943ae9d82ce9e4f5a4b1709ff41c"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0510IbnMascudBaghawi.Tafsir.Shamela0000041",
+      "file": "results/tafsir/0510IbnMascudBaghawi.Tafsir.Shamela0000041.jsonl",
+      "tasks": 6,
+      "sha256": "1a59b8f81dd7e3006374ab1165c26dfd6ce3c93ebb9bcb412a0a68fbff33afb7"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0535QawwamSunna.IcrabQuran.Shamela0036506",
+      "file": "results/tafsir/0535QawwamSunna.IcrabQuran.Shamela0036506.jsonl",
       "tasks": 1,
-      "sha256": "cf1f28e96aaa1997d7690a4f84d3f3b6696286c1e97b32a16a80a5462abf84ea"
+      "sha256": "7449c9df06ab0b7b09c06d655404246305e9f28dda97d3b67050cd86218b8fa6"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593",
+      "file": "results/tafsir/0553BayanHaqqNaysaburi.IjazBayan.Shamela0023593.jsonl",
+      "tasks": 1,
+      "sha256": "815417874361ff6a5b19ed620fcd34d5507902f090912bd93e5e5b6750d50234"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0597IbnJawzi.ZadMasir.JK000791",
+      "file": "results/tafsir/0597IbnJawzi.ZadMasir.JK000791.jsonl",
+      "tasks": 1,
+      "sha256": "d6a54e7b6d76ac54983ad9a62cdab282908340c488f38b0262b4cb6d20ad12fe"
     },
     {
       "section": "tafsir",
@@ -552,64 +1357,120 @@
       "section": "tafsir",
       "collection": "0660SultanCulamaCizzDinDimashqi.TafsirQuran.JK007018",
       "file": "results/tafsir/0660SultanCulamaCizzDinDimashqi.TafsirQuran.JK007018.jsonl",
-      "tasks": 1,
-      "sha256": "a3a25d3dee1ed6c0cc1a1dc1373b1f6a4a8a2bff8454279e6dfd9636961fbf53"
+      "tasks": 2,
+      "sha256": "43e38bd3fe1ac75cb7dc3d07cbe4b0386f9028e263bf8c341e37b8ea394e28c5"
     },
     {
       "section": "tafsir",
       "collection": "0671AbuCabdAllahQurtubi.JamicLiAhkamQuran.Tafsir01005",
       "file": "results/tafsir/0671AbuCabdAllahQurtubi.JamicLiAhkamQuran.Tafsir01005.jsonl",
-      "tasks": 2,
-      "sha256": "a466cbe2c6818d4f8e21ff3855334685c731de1f8b02aee3955eb3731e45f320"
+      "tasks": 11,
+      "sha256": "455fb58ae8be6473a030fa60773d48e0a67b090d788ddeab44a12c2d6ab9cba2"
     },
     {
       "section": "tafsir",
       "collection": "0730NizamDinNaysaburi.GharaibQuran.JK009268",
       "file": "results/tafsir/0730NizamDinNaysaburi.GharaibQuran.JK009268.jsonl",
-      "tasks": 1,
-      "sha256": "a176627abe75bd1e3f898cd0de1226996c3cc30aab75c4fe9ef5ed4b5daef59d"
+      "tasks": 2,
+      "sha256": "38820abbadefdfd3b12172f5c52274b5d524b4ea00b21f2c6840160ea053471f"
     },
     {
       "section": "tafsir",
       "collection": "0741KhazinBaghdadi.LubabTawil.Shamela0023628",
       "file": "results/tafsir/0741KhazinBaghdadi.LubabTawil.Shamela0023628.jsonl",
-      "tasks": 1,
-      "sha256": "b559c8744f2e945bdb760d6d34d3aedc9ee6107bdc049497296c14136dff25f4"
+      "tasks": 4,
+      "sha256": "daeab61a61445d7d0fe86d39919b2127c76e3c37acb17ac36fb48d0735304997"
     },
     {
       "section": "tafsir",
       "collection": "0745AbuHayyanGharnati.TafsirBahrMuhit.Shamela0023591",
       "file": "results/tafsir/0745AbuHayyanGharnati.TafsirBahrMuhit.Shamela0023591.jsonl",
-      "tasks": 3,
-      "sha256": "42be4e50006d5b4fe43dda267d5bc60dd128d6499ca2189a139b2b10a3db3406"
+      "tasks": 13,
+      "sha256": "d22a20e180e383bf7262ae88ee58d8e481fb105b7e626521910ff6dbb1f3c8ec"
     },
     {
       "section": "tafsir",
       "collection": "0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090",
       "file": "results/tafsir/0745AbuHayyanGharnati.TafsirNahrMadd.Tafsir08090.jsonl",
+      "tasks": 3,
+      "sha256": "6b3c1f766337ceaca446a15a55a7a1571cecec06e02e1f4903dcc4f6e2a13635"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0756IbnYusufSaminHalabi.CumdatHuffaz.Sham19Y0017829",
+      "file": "results/tafsir/0756IbnYusufSaminHalabi.CumdatHuffaz.Sham19Y0017829.jsonl",
       "tasks": 1,
-      "sha256": "3c567513feb9e9509be449496a0ed025408e216e2d6e2082f224e38e99c42fcd"
+      "sha256": "8d85fb81d2a593025ab13b6b0d67d1d1b964353c70e87e9e91554a2857bacbcb"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0795IbnRajabHanbali.RawaicTafsir.Shamela0010463",
+      "file": "results/tafsir/0795IbnRajabHanbali.RawaicTafsir.Shamela0010463.jsonl",
+      "tasks": 2,
+      "sha256": "eb94f4aede46e89994e4723fecf531cf9a4e80ca202fd3a6691fd0d9396aa717"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0817MajdDinFiruzabadi.TanwirMiqbas.JK000865",
+      "file": "results/tafsir/0817MajdDinFiruzabadi.TanwirMiqbas.JK000865.jsonl",
+      "tasks": 1,
+      "sha256": "6efa986dfd4bc31d81208da5174519d084390516a1c793eeb79d8eccc5bdcd97"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0852IbnHajarCasqalani.CujabFiBayanAsbab.JK001329",
+      "file": "results/tafsir/0852IbnHajarCasqalani.CujabFiBayanAsbab.JK001329.jsonl",
+      "tasks": 2,
+      "sha256": "5e176a871c03bb76f208bab09d1b216b842257fd91ef245e8dd0d314656ffb00"
     },
     {
       "section": "tafsir",
       "collection": "0873AbuZaydThacalibi.JawahirHisan.Sham19Y0023618",
       "file": "results/tafsir/0873AbuZaydThacalibi.JawahirHisan.Sham19Y0023618.jsonl",
-      "tasks": 1,
-      "sha256": "5d682cd46ea4561f4ed16fc4569608f280a88df68c566f807ba7796e3713bd92"
+      "tasks": 6,
+      "sha256": "f5e81b41ca2adb4c0d0e61a36c58739f3a1581e47156596f8c961fb8192a3942"
     },
     {
       "section": "tafsir",
       "collection": "0880IbnCadilHanbali.LubabFiCulumKitab.JK009266",
       "file": "results/tafsir/0880IbnCadilHanbali.LubabFiCulumKitab.JK009266.jsonl",
+      "tasks": 16,
+      "sha256": "9f09ec4dd46e360d1da6b3d344ee1752dba0fb823ca361513b5c4915c0465184"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0885BurhanDinBiqaci.MasacidNazar.Shamela0001404",
+      "file": "results/tafsir/0885BurhanDinBiqaci.MasacidNazar.Shamela0001404.jsonl",
+      "tasks": 1,
+      "sha256": "526e182e393c2e695b09b8301cefb8586ee24a06d170c2844ff4f7bbf9740a03"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0885BurhanDinBiqaci.NazmDurar.JK009270",
+      "file": "results/tafsir/0885BurhanDinBiqaci.NazmDurar.JK009270.jsonl",
+      "tasks": 1,
+      "sha256": "622821b638e743fbf761984df20de0b116c7bf855738ad63192edef56dbc0561"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0926ZakariyyaAnsari.FathRahman.Shamela0009086",
+      "file": "results/tafsir/0926ZakariyyaAnsari.FathRahman.Shamela0009086.jsonl",
+      "tasks": 1,
+      "sha256": "95286e21fd688a4f7ccadec31f79981ec76e856903d4a634d0f4df29f3ee75b1"
+    },
+    {
+      "section": "tafsir",
+      "collection": "0928MujirDinCulaymi.FathRahman.Sham19Y0014404",
+      "file": "results/tafsir/0928MujirDinCulaymi.FathRahman.Sham19Y0014404.jsonl",
       "tasks": 2,
-      "sha256": "a0414e960b0c98f247bbf2857a5e56d097dbd9d693b0ec9828c0cfb56d080344"
+      "sha256": "80faeeb7f92328e95610f85503121b9a0aed65ecffd30ee61c625d08f9c1e44f"
     },
     {
       "section": "tafsir",
       "collection": "0977KhatibShirbini.SirajMunir.Shamela0001466",
       "file": "results/tafsir/0977KhatibShirbini.SirajMunir.Shamela0001466.jsonl",
-      "tasks": 3,
-      "sha256": "1582c8c54af7820562fbe1d086b32b2875f45908ca3b46ede0adb19ddee312ea"
+      "tasks": 11,
+      "sha256": "79fb555f6728d7af3e6ed9f2c5602819544b8d5ab3398e3fa0b564d82c03c2fe"
     },
     {
       "section": "tafsir",
@@ -620,157 +1481,318 @@
     },
     {
       "section": "tafsir",
+      "collection": "1150IbnCaqila.Ziyada.Sham19Y0150960",
+      "file": "results/tafsir/1150IbnCaqila.Ziyada.Sham19Y0150960.jsonl",
+      "tasks": 1,
+      "sha256": "e32d69b73d12ab79e16a95dbcc4e6371c6ef5cc6698c76d2f5773fbb28f3c6a2"
+    },
+    {
+      "section": "tafsir",
       "collection": "1224IbnCajiba.BahrMadid.Shamela0010273",
       "file": "results/tafsir/1224IbnCajiba.BahrMadid.Shamela0010273.jsonl",
-      "tasks": 1,
-      "sha256": "d8fa29d53f0d1133cd2fa3164800de334d5604b943ab50ba26fb48445262c617"
+      "tasks": 3,
+      "sha256": "a904399bd30241411b74bc32ff787555b7b36d01026809c9284b90c0bfdffa13"
+    },
+    {
+      "section": "tafsir",
+      "collection": "1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766",
+      "file": "results/tafsir/1225ThanaAllahPanipati.TafsirMazhari.Shamela0021766.jsonl",
+      "tasks": 3,
+      "sha256": "9789a836b2edfda7d09d17357c89ebc33a74d4675aef84e775ba121f77f544bd"
     },
     {
       "section": "tafsir",
       "collection": "1255Shawkani.FathQadir.JK000465",
       "file": "results/tafsir/1255Shawkani.FathQadir.JK000465.jsonl",
-      "tasks": 2,
-      "sha256": "f6b342b98e551c1273100a671069da89ac46797e8faacb93bb1450b732c70548"
+      "tasks": 10,
+      "sha256": "c3a9142742da33c668b97ebeceff48f4809b64d3e9330fc5e239eda665582be3"
     },
     {
       "section": "tafsir",
       "collection": "1307Qannawji.FathBayan.Shamela0037458",
       "file": "results/tafsir/1307Qannawji.FathBayan.Shamela0037458.jsonl",
+      "tasks": 11,
+      "sha256": "e282feb3e722b797c1d526b2463474009c9ee9a4c47d9c39629c06b1556b9f12"
+    },
+    {
+      "section": "tafsir",
+      "collection": "1307Qannawji.NaylMaram.Shamela0009759",
+      "file": "results/tafsir/1307Qannawji.NaylMaram.Shamela0009759.jsonl",
       "tasks": 3,
-      "sha256": "34e5bf18ed8d59aa7402d3429aa075e91f691e8f1ca2fa72d3666930028cbb8a"
+      "sha256": "7e9c387b96356735534705e505e7b33f5748632685e87795dd924929d71b93fd"
+    },
+    {
+      "section": "tafsir",
+      "collection": "1316IbnCumarBantaniJawi.MarahLabid.Shamela0022769",
+      "file": "results/tafsir/1316IbnCumarBantaniJawi.MarahLabid.Shamela0022769.jsonl",
+      "tasks": 2,
+      "sha256": "d8881241028275ff874b54a2ed94ef72dfa7eec1b2307e1ddf11f04a08c51ccf"
     },
     {
       "section": "tafsir",
       "collection": "1332IbnMuhammadJamalDinQasimi.MahasinTawil.Tafsir02102",
       "file": "results/tafsir/1332IbnMuhammadJamalDinQasimi.MahasinTawil.Tafsir02102.jsonl",
+      "tasks": 4,
+      "sha256": "02f4d34f150b2d8911f3527327819f1ca5192d1da4134c7cc58cf761d826a203"
+    },
+    {
+      "section": "tafsir",
+      "collection": "1346CabdQadirBadran.Jawahir.Sham19Y0020643",
+      "file": "results/tafsir/1346CabdQadirBadran.Jawahir.Sham19Y0020643.jsonl",
       "tasks": 1,
-      "sha256": "e9b8ebbd4f9cf438eeffdd8736e7da19460e66f76a6280afd0fdf5657be3c006"
+      "sha256": "42533fa26812c7fff6d06d8fa5ff007d425ee736487dadb5872eae68fb10975f"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461",
+      "file": "results/tajwid/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461.jsonl",
+      "tasks": 3,
+      "sha256": "2d95e92eaf800ec64dc014c84366996aa159a8578f7acf0176ef8b21a1e8a3ad"
     },
     {
       "section": "tajwid",
       "collection": "0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101",
       "file": "results/tajwid/0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101.jsonl",
+      "tasks": 9,
+      "sha256": "de96cbfcc074ff6230467ef64c4fc6d8d9bb38fc3740d2c40dad5bd44fb7ea40"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104",
+      "file": "results/tajwid/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104.jsonl",
+      "tasks": 1,
+      "sha256": "8553db9bb4634d8f5ca645477664cdad13ef347f73ddab729fc6da7a2a185164"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660",
+      "file": "results/tajwid/0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660.jsonl",
       "tasks": 2,
-      "sha256": "e16f3e5988b69f9e67369b4c70a7921dadba87fd8408cc5794eb1c4b5556f118"
+      "sha256": "979169a1f9e0d46fa9964ad349f3ab401d9bf33b7d51087b81dc838341708690"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0403IbnZanjala.HujjatQiraat.JK000875",
+      "file": "results/tajwid/0403IbnZanjala.HujjatQiraat.JK000875.jsonl",
+      "tasks": 1,
+      "sha256": "f731c96202b66b2086d28d41cdc1da143cb523d1910a801dd77c8db08cba0fad"
     },
     {
       "section": "tajwid",
       "collection": "0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578",
       "file": "results/tajwid/0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578.jsonl",
-      "tasks": 3,
-      "sha256": "0f491262686704cc428712c96397dcef54ffecebef69f5a1f4911c5b27544dd5"
+      "tasks": 10,
+      "sha256": "4b5f0e41a9010b37385657c35afadce817b6c8b0e7ae374bb645fd337f4fe4a0"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0437MakkiIbnHammushQaysi.Ibana.Shamela0008676",
+      "file": "results/tajwid/0437MakkiIbnHammushQaysi.Ibana.Shamela0008676.jsonl",
+      "tasks": 1,
+      "sha256": "06bf9f0e07835dc006efb92e35b25358233d950f2630c646a448e295beb970d7"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0444AbuCamrDani.AhrufSabca.JK000453",
+      "file": "results/tajwid/0444AbuCamrDani.AhrufSabca.JK000453.jsonl",
+      "tasks": 1,
+      "sha256": "5ef681e3163f9921da611a2cccb13394770b3eebbf552387e05d19c902eabade"
     },
     {
       "section": "tajwid",
       "collection": "0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649",
       "file": "results/tajwid/0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649.jsonl",
-      "tasks": 3,
-      "sha256": "f3d8e82511cfbc1e650291b52da501061f8316b47a2cd32f35173d1f57c77256"
+      "tasks": 9,
+      "sha256": "6b0ae8bedb409fbaaa669b14c54a146138d2f338b311152a4123dd2ec6d3cf59"
     },
     {
       "section": "tajwid",
       "collection": "0444AbuCamrDani.TaysirFiQiraatSabc.Sham19Y0147812",
       "file": "results/tajwid/0444AbuCamrDani.TaysirFiQiraatSabc.Sham19Y0147812.jsonl",
-      "tasks": 1,
-      "sha256": "46f82526bc78143752c58a4ef46b7935bc9c50c8898583b3dfac295f8eed6814"
+      "tasks": 4,
+      "sha256": "4f6326ec97fb358153cc91c180b53cd7975f8a7da18832c518e7c6e2449f0b68"
     },
     {
       "section": "tajwid",
       "collection": "0446IbnCaliAhwazi.Wajiz.Shamela0011523",
       "file": "results/tajwid/0446IbnCaliAhwazi.Wajiz.Shamela0011523.jsonl",
-      "tasks": 3,
-      "sha256": "9a926bc6d77452ae48e57a5c25376ecdcb7eab0d20a71951bb0df97b9af285a1"
+      "tasks": 4,
+      "sha256": "cd32cbec2cffb24f4ad4bf2bcf6613287a7bf8f732b279ee206b8918f41f3d5e"
     },
     {
       "section": "tajwid",
       "collection": "0465IbnCaliMaghribi.KamilFiQiraat.Shamela0036957",
       "file": "results/tajwid/0465IbnCaliMaghribi.KamilFiQiraat.Shamela0036957.jsonl",
+      "tasks": 5,
+      "sha256": "6f085a1e0b0922f92006fe2b3ba3a7460b12be7a0be9f5ea57bd9a80460cb0a5"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795",
+      "file": "results/tajwid/0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795.jsonl",
+      "tasks": 4,
+      "sha256": "b0711da4c351e6e04da5bdfcd1884c97072ee1b566b6ba4f0c4b3a56671d4b9a"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0540IbnBadhish.IqnacFiQiraat.Shamela0010017",
+      "file": "results/tajwid/0540IbnBadhish.IqnacFiQiraat.Shamela0010017.jsonl",
+      "tasks": 4,
+      "sha256": "f30bb89141f9ed85965d3c0c0bbcee3027f80218d04e70e08f2a1d42646086e4"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0643CaliSakhawi.JamalQurra.Shamela0010460",
+      "file": "results/tajwid/0643CaliSakhawi.JamalQurra.Shamela0010460.jsonl",
       "tasks": 1,
-      "sha256": "a32954d399217cf7163b2455b2a7bd630fc2709dcb0205829a1ef721267dcd75"
+      "sha256": "c13c514612097b538baf3c40484079202b5130a1d83d96f46ae7e4a534f2deab"
     },
     {
       "section": "tajwid",
       "collection": "0665AbuShama.IbrazMacani.JK001292",
       "file": "results/tajwid/0665AbuShama.IbrazMacani.JK001292.jsonl",
-      "tasks": 6,
-      "sha256": "c16400c65030ce50ff4e520528ad020c0178f3d88071f6e548ddabdc8f3d9341"
+      "tasks": 16,
+      "sha256": "7a3cdc92b957295164071ec5c5edd6c2db6e2809df500e98c44188195d03f6b2"
     },
     {
       "section": "tajwid",
       "collection": "0705AbuMuhammadMalaqi.DurrNathir.Sham19Y0016999",
       "file": "results/tajwid/0705AbuMuhammadMalaqi.DurrNathir.Sham19Y0016999.jsonl",
-      "tasks": 2,
-      "sha256": "ce50122d5d7748d5a0f6763aee76ba7e0c8a50db538c4184e1720507f781f4d0"
+      "tasks": 13,
+      "sha256": "b4ad93326781499aefbfc1ad5c3aa074e5314efbd1ab8c15d86ce85a7d44eecb"
     },
     {
       "section": "tajwid",
       "collection": "0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864",
       "file": "results/tajwid/0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864.jsonl",
+      "tasks": 4,
+      "sha256": "6c8c3e7c1d738da720f154f19fa0d1b88ece9ccb584ce57e4314a326283b6fa0"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0743Diwani.RawdatTaqrir.Sham19Y0145211",
+      "file": "results/tajwid/0743Diwani.RawdatTaqrir.Sham19Y0145211.jsonl",
       "tasks": 1,
-      "sha256": "6df79f0209914bdc691e67d6d76d6ce95549da656872d78f9beebf2ec163fc7a"
+      "sha256": "7b270a3cefae67d0c1a19ee65f9d2c8475ecac41997699048a08361057bda7b3"
     },
     {
       "section": "tajwid",
       "collection": "0779IbnYusufAndalusiGharnati.TuhfatAqran.Shamela0001396",
       "file": "results/tajwid/0779IbnYusufAndalusiGharnati.TuhfatAqran.Shamela0001396.jsonl",
-      "tasks": 1,
-      "sha256": "a22f6368cf3b1e9eabaa50bc49c3d6098719ea020c8abdc96ba359c11efe04ad"
+      "tasks": 2,
+      "sha256": "cd0afa02bd0302a7da6f68a1b075020c28f46fc2c3bf8683a61ee0bd9b8536e0"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0794BadrDinZarkashi.BurhanFiCulumQuran.JK000162",
+      "file": "results/tajwid/0794BadrDinZarkashi.BurhanFiCulumQuran.JK000162.jsonl",
+      "tasks": 4,
+      "sha256": "173fdafd35c0d5aa10371c4adada743c5e00a61e34916b8f14e67daa21d73869"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0801IbnCuthmanIbnQasihBaghdadiCudhri.SirajQari.Shamela0095577",
+      "file": "results/tajwid/0801IbnCuthmanIbnQasihBaghdadiCudhri.SirajQari.Shamela0095577.jsonl",
+      "tasks": 4,
+      "sha256": "ff89a92daa957871ba576137dc25fc501d4ed7d9b9a57fff5e16b1435028731f"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.Nashr.Shamela0022642",
       "file": "results/tajwid/0833IbnJazari.Nashr.Shamela0022642.jsonl",
+      "tasks": 14,
+      "sha256": "8e2cc1b0341a898f66bd66b887e0919f6c9477e202e001c591b7055e7358931c"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0833IbnJazari.TahbirTaysir.JK009168",
+      "file": "results/tajwid/0833IbnJazari.TahbirTaysir.JK009168.jsonl",
+      "tasks": 2,
+      "sha256": "b60b93ef889e2ab08eb07004fa284ea8b3bf9d9c114a9a2b75caf9627c2f088d"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0833IbnJazari.TamhidFiCulumTajwid.Shamela0008194",
+      "file": "results/tajwid/0833IbnJazari.TamhidFiCulumTajwid.Shamela0008194.jsonl",
+      "tasks": 5,
+      "sha256": "7cd77dabdbe911e210e22a55aee11c9ca533b14a04bbb3c948be3734c359b362"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596",
+      "file": "results/tajwid/0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596.jsonl",
       "tasks": 4,
-      "sha256": "71b769b4b238ca1fd7a118913c3c3512949c77797b46b29c93cdfeecdeff42bf"
+      "sha256": "4d96facf7d92a65e12c3cf6fe777bf5b334f4719a76d261c11a121bfaf4a3063"
     },
     {
       "section": "tajwid",
       "collection": "0857MuhibbDinNuwayri.SharhTayyibatNashr.Shamela0038740",
       "file": "results/tajwid/0857MuhibbDinNuwayri.SharhTayyibatNashr.Shamela0038740.jsonl",
+      "tasks": 19,
+      "sha256": "324c189fe63be040fb0cf4768d28a152ea9b075fba3c7707a9c50373b36200a3"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080",
+      "file": "results/tajwid/0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080.jsonl",
       "tasks": 2,
-      "sha256": "07a07b3865ff98288d92a49c64fb047362cccfddf7b8d8b948531f8a3d91f5c2"
+      "sha256": "809492c10c7dbf844b81e3fbcc9516897d0aa252802f6878b7ae1d20d102302d"
+    },
+    {
+      "section": "tajwid",
+      "collection": "1083IbnBalbanDimashqi.BughyatMustafid.Sham19Y0017674",
+      "file": "results/tajwid/1083IbnBalbanDimashqi.BughyatMustafid.Sham19Y0017674.jsonl",
+      "tasks": 1,
+      "sha256": "3de55cc83e88f276baf746d326607e7c0871e818ebfa65c242b7141166e006a8"
     },
     {
       "section": "tajwid",
       "collection": "1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080",
       "file": "results/tajwid/1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080.jsonl",
-      "tasks": 2,
-      "sha256": "8e9f255001ddaac2d88c452ea087922f7e48470aed9a10860ffa5bb917373d2d"
+      "tasks": 13,
+      "sha256": "2d2527308b2c81807b2f3691536c7282c4bf9d7cb61a6eaa1a1c5eb61c0f28c6"
     },
     {
       "section": "tajwid",
       "collection": "1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083",
       "file": "results/tajwid/1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083.jsonl",
-      "tasks": 1,
-      "sha256": "ea5246e5f49336fc45f58f7fee523f84d83f506ac0858c5dfa1786e8155b433b"
+      "tasks": 8,
+      "sha256": "810ce1a3859c2cde96d3f7d66f085c6f65e1712473382156d8510f86fa74ae1b"
     },
     {
       "section": "wujuh",
       "collection": "0200YahyaIbnSallam.Tasarif.Shamela0011783",
       "file": "results/wujuh/0200YahyaIbnSallam.Tasarif.Shamela0011783.jsonl",
-      "tasks": 42,
-      "sha256": "40f19be55bcd374abcc708cf5fb14f4b95ba2603f47fecd5e658551720d0bf88"
+      "tasks": 122,
+      "sha256": "3781940ac0e0a620719879f9044722870b3e2c7a4f6777185f2610b4e6a2bb8b"
+    },
+    {
+      "section": "wujuh",
+      "collection": "0335IbnWahbKatib.BurhanFiWujuhBayan.Sham19Y0020986",
+      "file": "results/wujuh/0335IbnWahbKatib.BurhanFiWujuhBayan.Sham19Y0020986.jsonl",
+      "tasks": 4,
+      "sha256": "386f8006fa0556ed7cb2fd1169d6034674df5ff9e778c71d0f5abd8e52c06c23"
     },
     {
       "section": "wujuh",
       "collection": "0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660",
       "file": "results/wujuh/0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660.jsonl",
-      "tasks": 6,
-      "sha256": "d6a6df7530cad9f4a7f75ce53da4b79382403734a1e4e90cc72adeaf4784b91a"
+      "tasks": 19,
+      "sha256": "8d19149dca1663e9a6ff94534b453e2400730af0c1689a55f862fe0099c85b92"
     },
     {
       "section": "wujuh",
       "collection": "0395AbuHilalCaskari.WujuhWaNazair.Shamela0037586",
       "file": "results/wujuh/0395AbuHilalCaskari.WujuhWaNazair.Shamela0037586.jsonl",
-      "tasks": 5,
-      "sha256": "f13fdbb035723763f105c3e138f2ac659feea4fa009d0816c1a02a5d2b2cffb3"
+      "tasks": 17,
+      "sha256": "52b24e26880a49283b7ff7e993b143125bbd3e561d5083fb2ca76a634ca52003"
     },
     {
       "section": "wujuh",
       "collection": "0478IbnMuhammadDamghani.QamusQuran.ShamAY0034085",
       "file": "results/wujuh/0478IbnMuhammadDamghani.QamusQuran.ShamAY0034085.jsonl",
-      "tasks": 3,
-      "sha256": "ff906da03bd913814e09ae568d6e1469e1553adb6d8244cc30fa1794bc7584c1"
+      "tasks": 10,
+      "sha256": "c545d0caad5b2295de08bcbab7bb45fbe3253c56de9a2670c321f676191be55a"
     }
   ]
 }
