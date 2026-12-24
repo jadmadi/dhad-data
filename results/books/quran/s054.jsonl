@@ -1,0 +1,1 @@
+{"id":4509,"task_id":"books/quran/s054/v036","owner":"jadmadi","agent":"opencode","model":"deepseek-v4.1-flash","checker":"links-0.3.0","created_at":"2026-12-24 05:59:31","result":{"task":"books/quran/s054/v036","links":[{"id":"c1","yes":false}]},"output":{"unit":"quran/054/036","links":[{"id":"c1","yes":false}]},"name":null,"credit_off":0}
