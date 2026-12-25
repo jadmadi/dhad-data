@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-25T06:50:35.220Z",
+  "exportedAt": "2026-12-25T11:43:45.510Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 8767,
-  "uniqueTasks": 8763,
+  "fetchedRows": 9050,
+  "uniqueTasks": 9046,
   "bySection": {
     "books": 657,
     "irab": 2407,
@@ -14,7 +14,7 @@
     "qiraa": 628,
     "tafsir": 446,
     "tajwid": 424,
-    "waqf": 3616,
+    "waqf": 3899,
     "wujuh": 172
   },
   "files": [
@@ -2206,8 +2206,8 @@
       "section": "waqf",
       "collection": "0328AbuBakrIbnAnbari.IdahWaqfWaIbtida.Sham19Y0014255",
       "file": "results/waqf/0328AbuBakrIbnAnbari.IdahWaqfWaIbtida.Sham19Y0014255.jsonl",
-      "tasks": 357,
-      "sha256": "6505bee512258e3b05b8bdfeae0e25c57a04424d165b9fa9524a1ca90d9dd1ec"
+      "tasks": 399,
+      "sha256": "d3f56b4fdfc2cc0647b09cc88d332583810ede55ba4281cc10be4a1289f63a5a"
     },
     {
       "section": "waqf",
@@ -2227,8 +2227,8 @@
       "section": "waqf",
       "collection": "0338AbuJacfarNahhas.QatcWaItinaf.Sham19Y0020966",
       "file": "results/waqf/0338AbuJacfarNahhas.QatcWaItinaf.Sham19Y0020966.jsonl",
-      "tasks": 426,
-      "sha256": "ef38053d9425a5e398ece8737dc4f9133b159f9afa27b62d5b4ad5b26010d9d4"
+      "tasks": 470,
+      "sha256": "a753c82e46073ce115f961de68d4edabad7d6a784ef05d175b6cc8a643cc8c92"
     },
     {
       "section": "waqf",
@@ -2318,8 +2318,8 @@
       "section": "waqf",
       "collection": "0444AbuCamrDani.MuktafiFiWaqf.Shamela0026461",
       "file": "results/waqf/0444AbuCamrDani.MuktafiFiWaqf.Shamela0026461.jsonl",
-      "tasks": 314,
-      "sha256": "5f081e9e85e92c8aea1f66939bf7d1373b278d61897ef0fee434c39d1fe3ccea"
+      "tasks": 359,
+      "sha256": "d20a94e5c67b78a7268fc28835d0a1614f3b873511dcda7428fc86f5372cc588"
     },
     {
       "section": "waqf",
@@ -2766,8 +2766,8 @@
       "section": "waqf",
       "collection": "0926ZakariyyaAnsari.MaqsidLiTalkhis.JK009295",
       "file": "results/waqf/0926ZakariyyaAnsari.MaqsidLiTalkhis.JK009295.jsonl",
-      "tasks": 507,
-      "sha256": "db30ed0a9d65aec396ff2b554098df6699f028dfa4f87bd1b6d8c328bac4b8e3"
+      "tasks": 570,
+      "sha256": "8baf16d9c060e12849e28874f1ca6630465e96c800c9c3d30468ed4648faa5c3"
     },
     {
       "section": "waqf",
@@ -2829,8 +2829,8 @@
       "section": "waqf",
       "collection": "1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496",
       "file": "results/waqf/1100IbnCabdKarimAshmuniMisri.ManarHuda.Shamela0006496.jsonl",
-      "tasks": 1179,
-      "sha256": "903f6a68f03427bdf60c9b33c939a0ee67c8e6f526bc0c00817498b16631adcc"
+      "tasks": 1268,
+      "sha256": "09f15cc48529577729d105c157969ad5f0299576da9c6c550f182dd841fc8e5a"
     },
     {
       "section": "waqf",
