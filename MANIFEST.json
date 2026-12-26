@@ -1,16 +1,16 @@
 {
-  "exportedAt": "2026-12-25T21:55:54.808Z",
+  "exportedAt": "2026-12-26T04:26:58.511Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 10781,
-  "uniqueTasks": 10777,
+  "fetchedRows": 11282,
+  "uniqueTasks": 11278,
   "bySection": {
     "books": 657,
     "irab": 2407,
-    "names": 1602,
+    "names": 2103,
     "nuzul": 413,
     "qiraa": 628,
     "tafsir": 446,
@@ -702,8 +702,8 @@
       "section": "names",
       "collection": "quran",
       "file": "results/names/quran.jsonl",
-      "tasks": 1602,
-      "sha256": "68abfa45129ba8fdb0b73d839f2fcef106f54949dfbb2db7ca164b0c3541c0a8"
+      "tasks": 2103,
+      "sha256": "f36abd7a9e9e19573ae521f150e5e12ab7ec05bcb7ed769f5bfd5f3f1d0c0755"
     },
     {
       "section": "nuzul",
