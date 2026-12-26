@@ -1,14 +1,14 @@
 {
-  "exportedAt": "2026-12-26T22:44:04.516Z",
+  "exportedAt": "2026-12-26T22:54:52.858Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 16641,
-  "uniqueTasks": 16636,
+  "fetchedRows": 16854,
+  "uniqueTasks": 16849,
   "bySection": {
-    "books": 2632,
+    "books": 2845,
     "irab": 2407,
     "names": 2409,
     "nuzul": 413,
@@ -30,176 +30,176 @@
       "section": "books",
       "collection": "quran/s002",
       "file": "results/books/quran/s002.jsonl",
-      "tasks": 142,
-      "sha256": "b9fb625b86dffc6a21b85eb09e6045887a2eae17c6a635f3d14d0e1e6bc76e2f"
+      "tasks": 157,
+      "sha256": "82600ace88e067225280236eb196b8ef1e71ba3f7bbb7d65193272043152383c"
     },
     {
       "section": "books",
       "collection": "quran/s003",
       "file": "results/books/quran/s003.jsonl",
-      "tasks": 106,
-      "sha256": "005e067efd779bd8f50003bc53e1609bb8c179dada696ec5c3429d5d29a74555"
+      "tasks": 117,
+      "sha256": "7fd16608eb63ae124f439f929ca1c3a515d09614418cba0bddf3065e4fec7c17"
     },
     {
       "section": "books",
       "collection": "quran/s004",
       "file": "results/books/quran/s004.jsonl",
-      "tasks": 81,
-      "sha256": "c988d887e87595be946c6a0ad577cf97fdc9398466a851945964044af20dafab"
+      "tasks": 88,
+      "sha256": "502ae33ec512f311d3b1312d9e33ae9f9c5b440466492872a029ab2e8e3fcd8f"
     },
     {
       "section": "books",
       "collection": "quran/s005",
       "file": "results/books/quran/s005.jsonl",
-      "tasks": 68,
-      "sha256": "6fc8bd82bbf09949be3b62b7bfc5623f09632d3d546a3c5e883e794602a6137d"
+      "tasks": 70,
+      "sha256": "2fda1f720d7579ed6fe98d015078c995eff0af0780b32301d45a4dbf97778686"
     },
     {
       "section": "books",
       "collection": "quran/s006",
       "file": "results/books/quran/s006.jsonl",
-      "tasks": 79,
-      "sha256": "43fc9c8e6cd76d617e4b87b1fa3083f1a164dab9bb786b9f99026a59c068040c"
+      "tasks": 87,
+      "sha256": "743b278735708596c7e7029f0d659d274a45822ba4287c7a582fea26c4616245"
     },
     {
       "section": "books",
       "collection": "quran/s007",
       "file": "results/books/quran/s007.jsonl",
-      "tasks": 88,
-      "sha256": "e4c307afec9c4c134de5e9ce5d42e7d1930a8ae5cdb4b3c915a3cf54811e5799"
+      "tasks": 95,
+      "sha256": "07cea7d4f7a13fa07ba2d40fd693977e49301825c986327453cada17eaecadbc"
     },
     {
       "section": "books",
       "collection": "quran/s008",
       "file": "results/books/quran/s008.jsonl",
-      "tasks": 32,
-      "sha256": "61ba2eba7cce67450eadd59e001d04126ff67e588c9f1a15c3f1635bccde171c"
+      "tasks": 36,
+      "sha256": "c5faa31085b84fc0605bf595b834c32f8026c6a25523b67ac707343a6c41fac8"
     },
     {
       "section": "books",
       "collection": "quran/s009",
       "file": "results/books/quran/s009.jsonl",
-      "tasks": 75,
-      "sha256": "b9dee1f890a0d8de2eb4faf4b1f0c96eee6d79d6268a54ef105fde18f2a39ea5"
+      "tasks": 83,
+      "sha256": "49f262e2f239d2debd056d739f6fdcb10f1993bf9739d5b3aed2c9d8a20db9e1"
     },
     {
       "section": "books",
       "collection": "quran/s010",
       "file": "results/books/quran/s010.jsonl",
-      "tasks": 51,
-      "sha256": "433426bfe51a78f2e793c783c5ac48cfb2f2c556ee39bffec0567d3a7828a0ee"
+      "tasks": 54,
+      "sha256": "70264226767657cd170670a12a70ad4889200b6768e1b923a92ac57f96326560"
     },
     {
       "section": "books",
       "collection": "quran/s011",
       "file": "results/books/quran/s011.jsonl",
-      "tasks": 69,
-      "sha256": "2550529bb0529f5b3b84ccbc5b13d170196fac51e8991a68b99eb254d7eb1351"
+      "tasks": 71,
+      "sha256": "dfa16c12ddb6dd274eea66ab47aac884fd1772763ac6099a7b15651da5a28bdd"
     },
     {
       "section": "books",
       "collection": "quran/s012",
       "file": "results/books/quran/s012.jsonl",
-      "tasks": 51,
-      "sha256": "08b04cb096fb2a2894202740ea8215f244ec8c4985f7252d80cb7086c23c529a"
+      "tasks": 57,
+      "sha256": "c9519cccb147d4e2056ba4691bc3df28b1179f292d87e67ed32183669908f8b3"
     },
     {
       "section": "books",
       "collection": "quran/s013",
       "file": "results/books/quran/s013.jsonl",
-      "tasks": 18,
-      "sha256": "0ec123f569dcc16e51b8eb009846f90ca4c6d131875672a75386da91e13240b0"
+      "tasks": 19,
+      "sha256": "806e2dc71e606a73ba7f7ca0ec05a0031d854d6839bfa35fedecfbf27875e274"
     },
     {
       "section": "books",
       "collection": "quran/s014",
       "file": "results/books/quran/s014.jsonl",
-      "tasks": 24,
-      "sha256": "78fc6ab41e4099d0e48d6a4a0367516c6f62a9a78c5be8ae920e7edff56e0bd0"
+      "tasks": 25,
+      "sha256": "1021ae12de34bb750d1d84fc8038103bff168f5c4d98fcbe07a7ed937ee074ca"
     },
     {
       "section": "books",
       "collection": "quran/s015",
       "file": "results/books/quran/s015.jsonl",
-      "tasks": 32,
-      "sha256": "6aae06dca60320476d80e1f463cad64793c298bd579ed168e95246d9169c55a3"
+      "tasks": 35,
+      "sha256": "6c9700b03f312230e8afe9ff8f8f5e18eb1817470a9a021772ff5cd9f7515cad"
     },
     {
       "section": "books",
       "collection": "quran/s016",
       "file": "results/books/quran/s016.jsonl",
-      "tasks": 47,
-      "sha256": "b7972e9a09027c3f26915112893a578486071f61af5949bb5091c2c042e3ddc4"
+      "tasks": 48,
+      "sha256": "bd3633721e418fd77748918f7e3087c9b47b82347ca9b9268b52726fe3345de6"
     },
     {
       "section": "books",
       "collection": "quran/s017",
       "file": "results/books/quran/s017.jsonl",
-      "tasks": 51,
-      "sha256": "81243e548d61281338879bd7f145356b8d4c8c1582e154a94007ddd00b15b749"
+      "tasks": 53,
+      "sha256": "b079be32002523237faea8ae62441c8c2cdadbc85b240eb03fa397591f4a2fc3"
     },
     {
       "section": "books",
       "collection": "quran/s018",
       "file": "results/books/quran/s018.jsonl",
-      "tasks": 53,
-      "sha256": "a4ecb55ce0ed9a7051d1eec4ccbb81a5f3061f4fa35c5b6352b8707b173ac0aa"
+      "tasks": 55,
+      "sha256": "b9c2771a7bf02b871bb26fcf1e97d72a6594ccf1829ec8ef0131b685517abd9e"
     },
     {
       "section": "books",
       "collection": "quran/s019",
       "file": "results/books/quran/s019.jsonl",
-      "tasks": 40,
-      "sha256": "ecd8ee03a77b794109ffccd01bfccf1495fe28f51fcff8df652f5abd61918639"
+      "tasks": 45,
+      "sha256": "5cab9e5d0d9f315de00d97e3040b65a77636a079dcc956e1ba5ae3bb08c3afb4"
     },
     {
       "section": "books",
       "collection": "quran/s020",
       "file": "results/books/quran/s020.jsonl",
-      "tasks": 52,
-      "sha256": "b6e476182764b865edb09d7b55acb4417835d665cfed6db0ec07cba1fab34c82"
+      "tasks": 60,
+      "sha256": "b8b32d0801d8feef3336bad996c7eee3a1d5441466a61b996ef04e81b5b65557"
     },
     {
       "section": "books",
       "collection": "quran/s021",
       "file": "results/books/quran/s021.jsonl",
-      "tasks": 64,
-      "sha256": "0d34e802a1f5e44eda5e52573c0c7bd42593b378598cacf8809398a0e52ebd88"
+      "tasks": 68,
+      "sha256": "734eef3f01c87d5a0db6d6592bbedce8bc4dd9dad60797a68a66de99a70a2ed2"
     },
     {
       "section": "books",
       "collection": "quran/s022",
       "file": "results/books/quran/s022.jsonl",
-      "tasks": 27,
-      "sha256": "72c013c3361cd90d4c47f0e9965071480bf8e7b881495bf82f34cd8b090da9fd"
+      "tasks": 31,
+      "sha256": "0e4521fd2fd638143310ed124f187b58cb5d5013542a1ffa78131f9d0b32393b"
     },
     {
       "section": "books",
       "collection": "quran/s023",
       "file": "results/books/quran/s023.jsonl",
-      "tasks": 41,
-      "sha256": "ea1d3e33330c457ca06f7d6ec29aed3b85903d14a56b78272ba92b0d266b76aa"
+      "tasks": 47,
+      "sha256": "351d3643b3d0c3af00c621cf3f69519f0d8b0c328ddf098b8b2cd29dd5efa35b"
     },
     {
       "section": "books",
       "collection": "quran/s024",
       "file": "results/books/quran/s024.jsonl",
-      "tasks": 29,
-      "sha256": "808631db41000ed59ed2a512c132b7e4828280786696ef991c5f8241f1145688"
+      "tasks": 31,
+      "sha256": "0606fadb15de40a7545eeaf0b929e966e4c4c61de109512fab675616b32b20a3"
     },
     {
       "section": "books",
       "collection": "quran/s025",
       "file": "results/books/quran/s025.jsonl",
-      "tasks": 35,
-      "sha256": "abc3d983467055282db95270b8781058e12098188720a25a074dac7dfe194bfc"
+      "tasks": 41,
+      "sha256": "ae01c5a9e28913aec7fd7a4cef5f9547700404058fdbe10bdddaca678cdc6a79"
     },
     {
       "section": "books",
       "collection": "quran/s026",
       "file": "results/books/quran/s026.jsonl",
-      "tasks": 45,
-      "sha256": "ceccd90d48bd8269fc4950d14d41bc282e5474282d2ec589e75890d712d6677f"
+      "tasks": 47,
+      "sha256": "9aa0ad07a9a71037da5714ae62949297c80a9b4d7ded249ffe9381f3e21cef35"
     },
     {
       "section": "books",
@@ -212,29 +212,29 @@
       "section": "books",
       "collection": "quran/s028",
       "file": "results/books/quran/s028.jsonl",
-      "tasks": 36,
-      "sha256": "20ed89047c20be96a33846eb064928869483b11b0f7bcbf9a1d8f466f6f1717a"
+      "tasks": 38,
+      "sha256": "53d7921fa3de7c8c67b8804261f8270fda2b59b13a866925c1bc751ce1b557e9"
     },
     {
       "section": "books",
       "collection": "quran/s029",
       "file": "results/books/quran/s029.jsonl",
-      "tasks": 17,
-      "sha256": "2f365df7e3c8f4bdb1cf63872b7693e5f87525e3660d1c0c9dc83aacb5693e70"
+      "tasks": 20,
+      "sha256": "ea9dd12f4044c38c2cc52ed915ae7316c62a46a7cfa2c3bc0a1c9a68389b0a25"
     },
     {
       "section": "books",
       "collection": "quran/s030",
       "file": "results/books/quran/s030.jsonl",
-      "tasks": 24,
-      "sha256": "4eaab8d779c9494d244735930775494955505d3b9aff96008880b9e3bbda7fe3"
+      "tasks": 26,
+      "sha256": "722695c3b14242948acee57bf9d9a792f73333dd6d2f62351c8d939d3f5b95bb"
     },
     {
       "section": "books",
       "collection": "quran/s031",
       "file": "results/books/quran/s031.jsonl",
-      "tasks": 15,
-      "sha256": "0e477f6964489d2026640920b10f5f2de97463d62bde6e8a541e380a921612c9"
+      "tasks": 18,
+      "sha256": "b8ad754b8788e98c21c7edb54bc322237142ea380a7523c6dd26c8b01e675a79"
     },
     {
       "section": "books",
@@ -247,92 +247,92 @@
       "section": "books",
       "collection": "quran/s033",
       "file": "results/books/quran/s033.jsonl",
-      "tasks": 37,
-      "sha256": "f5dacc6f349dec5d46fa120e1d2f234ccb0fd2e65db2c7e8fb096ca8bf16f434"
+      "tasks": 39,
+      "sha256": "f15163f46562d921c397bf0b46ca541efac75d4a791731c000a5b7aea5c1aaaf"
     },
     {
       "section": "books",
       "collection": "quran/s034",
       "file": "results/books/quran/s034.jsonl",
-      "tasks": 28,
-      "sha256": "7a55becea90c2e58c7c64f9bb9cb14aa2026067d67c97fcf7b39ef224fe7012b"
+      "tasks": 29,
+      "sha256": "cc288bfb4579187f19eb59cb67ad81fd6dbde029842b82d049b6c888884fa1fa"
     },
     {
       "section": "books",
       "collection": "quran/s035",
       "file": "results/books/quran/s035.jsonl",
-      "tasks": 28,
-      "sha256": "c20e3fd135016aa11df9061fdabaf24a53a0ead91f0aefbe9b2bbe4bbedcd1c9"
+      "tasks": 30,
+      "sha256": "abce5a4e04303c66e56b1b39443a9cad14cae82cac235fa0c8d3b892447501fc"
     },
     {
       "section": "books",
       "collection": "quran/s036",
       "file": "results/books/quran/s036.jsonl",
-      "tasks": 31,
-      "sha256": "35605c5bf37d7b7684f476b22348a48edf62149a862d4a92b63c9d5d04c76fda"
+      "tasks": 33,
+      "sha256": "91f6031d7ffe5f2778060beac549c9d0306b9c02271ebe580e241f170a7c366d"
     },
     {
       "section": "books",
       "collection": "quran/s037",
       "file": "results/books/quran/s037.jsonl",
-      "tasks": 61,
-      "sha256": "4f5e5c95c4ebcdace6053c3c9c116c887264430428dd5b70b67a43ad86a08f8e"
+      "tasks": 70,
+      "sha256": "e18bc0ea170db46b4a9e0b2310f10e5e73d5cd1764c420fd0e8c1e9bc792671e"
     },
     {
       "section": "books",
       "collection": "quran/s038",
       "file": "results/books/quran/s038.jsonl",
-      "tasks": 47,
-      "sha256": "da15627098b815bb9bc8665c868789328ff4043d8eabc1bf085ccf43fbf8d152"
+      "tasks": 51,
+      "sha256": "3e75bfa10d20db7e0345783ec212dde062af724091aad85e28651455fe8aee7a"
     },
     {
       "section": "books",
       "collection": "quran/s039",
       "file": "results/books/quran/s039.jsonl",
-      "tasks": 43,
-      "sha256": "0e815fc4b8a0d999945d602b0dbd1fe14e09b3a1f431ea1c1da04f9229b64315"
+      "tasks": 44,
+      "sha256": "18c201e9ed49d6cd2240052370e21645e45ed4bc3f2fd7e8fae91fe8e97411fd"
     },
     {
       "section": "books",
       "collection": "quran/s040",
       "file": "results/books/quran/s040.jsonl",
-      "tasks": 51,
-      "sha256": "95d226596aa5c1e66839cb0e411328b1dce18e329a9a63af89fcdda00006a2d3"
+      "tasks": 53,
+      "sha256": "0e79d44009fb2109f101a5936b688b8f44b4b1ef5a83bfcba3159c3cb5efb042"
     },
     {
       "section": "books",
       "collection": "quran/s041",
       "file": "results/books/quran/s041.jsonl",
-      "tasks": 31,
-      "sha256": "455e01d616d5beb0443ebd9d5d4180ba7762ff2e61b683e4ca66b4ebc62110ce"
+      "tasks": 32,
+      "sha256": "03ffb10e04733df101b8333d981057f77b5e3ebf8f7003c20d35f65c3af5ea86"
     },
     {
       "section": "books",
       "collection": "quran/s042",
       "file": "results/books/quran/s042.jsonl",
-      "tasks": 26,
-      "sha256": "3e003bbb28f239ae4c5501a694430325c7750de66a2ce52f765a78e723008a6a"
+      "tasks": 30,
+      "sha256": "1b63cc04bb7d75ef48e19f098d9d0854484e2409f1356917ec84fe95a3fa6743"
     },
     {
       "section": "books",
       "collection": "quran/s043",
       "file": "results/books/quran/s043.jsonl",
-      "tasks": 34,
-      "sha256": "e24547cab78657a8335439e0be81a48f88be8d708fbdf7351da8f10c05cc3e7e"
+      "tasks": 40,
+      "sha256": "1fa54852595f1fce8ed360be77824eb0e50c6481327dcdb2a0ab7771d4ad22a5"
     },
     {
       "section": "books",
       "collection": "quran/s044",
       "file": "results/books/quran/s044.jsonl",
-      "tasks": 27,
-      "sha256": "ecfa075f27d0300b469e1a7d69ea0045efe33c147405475c202abbe30730313a"
+      "tasks": 29,
+      "sha256": "df964e1ba9ee9b693dfe90f4e2069c82dc8243f50e5d420230322312115d4e1e"
     },
     {
       "section": "books",
       "collection": "quran/s045",
       "file": "results/books/quran/s045.jsonl",
-      "tasks": 17,
-      "sha256": "04592cf46aa6d02fbe55182303582aeb5e0115dc6a5f98097d2f14df25d3eee0"
+      "tasks": 18,
+      "sha256": "8e4ea777d857ee56d425e5dfcc7e9c7c7468066808b64ec92db0c4ce7a39b7da"
     },
     {
       "section": "books",
@@ -345,15 +345,15 @@
       "section": "books",
       "collection": "quran/s047",
       "file": "results/books/quran/s047.jsonl",
-      "tasks": 16,
-      "sha256": "3fa941ce34a77f21901d333172197e8afdbf84c6dedb64935dbca3a3c8249d0b"
+      "tasks": 17,
+      "sha256": "738b907e154f0fb2e5ceea030e6be3b4e6e021dbc691991c7d839fa4de030b09"
     },
     {
       "section": "books",
       "collection": "quran/s048",
       "file": "results/books/quran/s048.jsonl",
-      "tasks": 14,
-      "sha256": "612d96f0768b0872fc10c0ad67d3f37df79077c99817e2da702fbb1aaf4a7c57"
+      "tasks": 15,
+      "sha256": "8925881634fbf6f3bef452d7df37a9b57855086aa0cc48f02ddff95263bb5d49"
     },
     {
       "section": "books",
@@ -366,78 +366,78 @@
       "section": "books",
       "collection": "quran/s050",
       "file": "results/books/quran/s050.jsonl",
-      "tasks": 20,
-      "sha256": "84a614addda11057fd1f3ebd236d4804098690bdfc702370d8d3a616de3afffd"
+      "tasks": 22,
+      "sha256": "2083996fec8359c6d64107c65aa386f93ea026c48866e4151395c814a5c793bd"
     },
     {
       "section": "books",
       "collection": "quran/s051",
       "file": "results/books/quran/s051.jsonl",
-      "tasks": 26,
-      "sha256": "a4f95846d69a5743f3c139d43437bfb76463fb1dc34d2b95979c88f261f2f8bb"
+      "tasks": 28,
+      "sha256": "75985749cb4575bdd072ac6eaa01988494ad344e0bcef6fe88905557bfedaf56"
     },
     {
       "section": "books",
       "collection": "quran/s052",
       "file": "results/books/quran/s052.jsonl",
-      "tasks": 28,
-      "sha256": "b382c0a75cd9cba74d7f45e19a567c1ce041c6fd3f5a273ddcba5c7abde5f55c"
+      "tasks": 29,
+      "sha256": "5d2d5425e3c69e549ad5d1c3800f7bce4af08feb94faa410975188dfd9efad01"
     },
     {
       "section": "books",
       "collection": "quran/s053",
       "file": "results/books/quran/s053.jsonl",
-      "tasks": 22,
-      "sha256": "d4a1e785be2fd6fe45d96108a9aa5c762c33c38b97302b363570a1ddda94ed06"
+      "tasks": 24,
+      "sha256": "3fbf2551048d5e8937b323b921121a208f7df735540984b49ec9a8a73859b7b5"
     },
     {
       "section": "books",
       "collection": "quran/s054",
       "file": "results/books/quran/s054.jsonl",
-      "tasks": 27,
-      "sha256": "dd7df81506b1248833a55cd00289816a4d7708e60447e354aee003da920cf5df"
+      "tasks": 28,
+      "sha256": "6f3fe6a1a2722c60167fdf09815bdb491682bc509f98fff55fa2d639dd9da3d8"
     },
     {
       "section": "books",
       "collection": "quran/s055",
       "file": "results/books/quran/s055.jsonl",
-      "tasks": 14,
-      "sha256": "dcf1fb0a34fa759038650b14182438797d48495a31e9d5ac07fe4c9c0830e0cd"
+      "tasks": 16,
+      "sha256": "f37f19e48b5102aa822816d5f54284a02fd43ebddcaf313c16f3399c14212b86"
     },
     {
       "section": "books",
       "collection": "quran/s056",
       "file": "results/books/quran/s056.jsonl",
-      "tasks": 27,
-      "sha256": "532dad6ec26acfa0c395df95250016d8be3dbc3f3b6823315683a4f8a82e0c91"
+      "tasks": 29,
+      "sha256": "45003693244465b5f91545b2f149da42935e3057592784d999770feb3581d994"
     },
     {
       "section": "books",
       "collection": "quran/s057",
       "file": "results/books/quran/s057.jsonl",
-      "tasks": 14,
-      "sha256": "749e02cc921f05ba2a43c4771c8078ac09f2ba29dd73c21504f6ea6d246c54d1"
+      "tasks": 16,
+      "sha256": "5e8df301b07f7df3afb3db0d2552d17a76c76e3ce7030e6f8e5f38180d35e0e2"
     },
     {
       "section": "books",
       "collection": "quran/s058",
       "file": "results/books/quran/s058.jsonl",
-      "tasks": 16,
-      "sha256": "daebb3dd08825efcf265a363a39da2b16c61a80ae77ac17352176f24b3dc88ce"
+      "tasks": 17,
+      "sha256": "8e52485eba8d18f1a5f09fb8a22511491b28acce67463a4df713f9da17204063"
     },
     {
       "section": "books",
       "collection": "quran/s059",
       "file": "results/books/quran/s059.jsonl",
-      "tasks": 11,
-      "sha256": "7b230e9c9dce5671dff1ecf9c7394aafe1939456b2ac637bb86cbafd31ba9216"
+      "tasks": 13,
+      "sha256": "08ebe87b9c4dbe52e1681172505d19758a20b40b37033d1d74565acc2f8ef4e1"
     },
     {
       "section": "books",
       "collection": "quran/s060",
       "file": "results/books/quran/s060.jsonl",
-      "tasks": 6,
-      "sha256": "7c467c0dc6f2d7542c7fb361fee68b3c2b35961e846cf5377de4712cc2a79b66"
+      "tasks": 8,
+      "sha256": "7f1cc7dbfa722fed67469274c5c8908a67f36809add46a8c43e844af63a54c8c"
     },
     {
       "section": "books",
@@ -450,15 +450,15 @@
       "section": "books",
       "collection": "quran/s062",
       "file": "results/books/quran/s062.jsonl",
-      "tasks": 7,
-      "sha256": "15dee44681a2018cafa5c688a0ce8cc8e07cd3005334faf7fb5eb66c8cd602e9"
+      "tasks": 8,
+      "sha256": "54066a6826862e7ef67c5c8be0e3504f4b4606e728c43d7fc39e8b8622a3f0a5"
     },
     {
       "section": "books",
       "collection": "quran/s063",
       "file": "results/books/quran/s063.jsonl",
-      "tasks": 5,
-      "sha256": "a86b76940306b6fc39f2f734ccd97082a900fd2f84d5cf10d7401f940662cbc8"
+      "tasks": 6,
+      "sha256": "6ef827abc13a5afd8ceba6e73637b03b47732dbd107726fdbb62850cdfb49291"
     },
     {
       "section": "books",
@@ -485,29 +485,29 @@
       "section": "books",
       "collection": "quran/s067",
       "file": "results/books/quran/s067.jsonl",
-      "tasks": 16,
-      "sha256": "807e87cd24503fdec184d05087b572a87a4d1078a204d9a23a963782a383cb17"
+      "tasks": 17,
+      "sha256": "76bb2aff64f8d6c1211218582f4a1c4e0f727fb860325ee49a50effe05ffc429"
     },
     {
       "section": "books",
       "collection": "quran/s068",
       "file": "results/books/quran/s068.jsonl",
-      "tasks": 23,
-      "sha256": "327eee178e83ea0d0f8bacdac7004b03391b83d1a053793e8a041b51c9119165"
+      "tasks": 25,
+      "sha256": "512904afc946495f4c3a37662e25c8db4a21b06d68aff989eedb8d4c551d4167"
     },
     {
       "section": "books",
       "collection": "quran/s069",
       "file": "results/books/quran/s069.jsonl",
-      "tasks": 17,
-      "sha256": "2461c91bc05fcb8f2b226b516fa1959c55bc36fd77e35bd40363c5d2bb438d9b"
+      "tasks": 19,
+      "sha256": "56b9c42454b1dd1f2249f236c502d1d09aab73eda7ed336e8952d171295afc52"
     },
     {
       "section": "books",
       "collection": "quran/s070",
       "file": "results/books/quran/s070.jsonl",
-      "tasks": 13,
-      "sha256": "8f59c0c2ca361176486d99629874990293666a69f50fc2422a0c5c9a191fe2b4"
+      "tasks": 15,
+      "sha256": "8f6cffd2d108ea5d059c2bbdaa17bc82c1eaa7b7c75902bb62b9df78ecd5aeef"
     },
     {
       "section": "books",
@@ -520,8 +520,8 @@
       "section": "books",
       "collection": "quran/s072",
       "file": "results/books/quran/s072.jsonl",
-      "tasks": 15,
-      "sha256": "5b9b8b11464c71fbf36554c5efd962c79c3fd7692d26fab289b7940cb5554762"
+      "tasks": 16,
+      "sha256": "8ed87be4da40c30ba9271579ec31cd7ff0f8e47b787ca0914b4c787c3974b3a8"
     },
     {
       "section": "books",
@@ -534,15 +534,15 @@
       "section": "books",
       "collection": "quran/s074",
       "file": "results/books/quran/s074.jsonl",
-      "tasks": 12,
-      "sha256": "637ac03e30099641d2d6788c784534ff0ec61865731666858239e9a140e4cc48"
+      "tasks": 13,
+      "sha256": "13c87c46a4d8518e0729ea5d4ac87c03418898e878c831921df852a0315a0eae"
     },
     {
       "section": "books",
       "collection": "quran/s075",
       "file": "results/books/quran/s075.jsonl",
-      "tasks": 13,
-      "sha256": "7136e8ea34af883e79be60396c6423921f57860336b8c5b6c522c410159a4410"
+      "tasks": 15,
+      "sha256": "75bcfdb0172c8ca0651ba1cf2688de67ba840162de196fd7d32c3c7a00d7f373"
     },
     {
       "section": "books",
@@ -555,22 +555,22 @@
       "section": "books",
       "collection": "quran/s077",
       "file": "results/books/quran/s077.jsonl",
-      "tasks": 7,
-      "sha256": "4797a317606b9e26dd8cb80450577e5e1255001a5e66ba9c097f3bf0f2c88f02"
+      "tasks": 8,
+      "sha256": "5814e2bdaa476e31f1e455bdb7c5c425db89fbb19864deca1bda323313065d88"
     },
     {
       "section": "books",
       "collection": "quran/s078",
       "file": "results/books/quran/s078.jsonl",
-      "tasks": 8,
-      "sha256": "5caeca494a338c697bd52264804f273a380aa7991fb874ad1bb38a04821ce4c3"
+      "tasks": 10,
+      "sha256": "d16fa79e35862b0811de4b93e3b40a18ad2759dcfed9e0e641544b5572e06b15"
     },
     {
       "section": "books",
       "collection": "quran/s079",
       "file": "results/books/quran/s079.jsonl",
-      "tasks": 11,
-      "sha256": "1715e0be96b81c7fe5c67fdaa8e9307bc71694ad0c7366bda4bb91d58a80c137"
+      "tasks": 12,
+      "sha256": "298de5aeae959d175e6836fd93af8d84c631e4c0f8675da11eadcc861bf8a8f1"
     },
     {
       "section": "books",
@@ -597,15 +597,15 @@
       "section": "books",
       "collection": "quran/s083",
       "file": "results/books/quran/s083.jsonl",
-      "tasks": 10,
-      "sha256": "3cc0e4cf5b8043c7be604ce042ddff15113f7e5027d88961192e2a025529f8f2"
+      "tasks": 11,
+      "sha256": "a75c9149462f2c7b84341a5de002b5fdd589f6e54f43ebca66f1c4439c365c1c"
     },
     {
       "section": "books",
       "collection": "quran/s084",
       "file": "results/books/quran/s084.jsonl",
-      "tasks": 7,
-      "sha256": "58ce10ac91fb722ed1f0bded2a7f51f6942e957757cba8d32fe1bbd300049b5d"
+      "tasks": 8,
+      "sha256": "dd323ce25d9c869e24af06c3506c4f51374c751f6fc236feca777d0382c9ef82"
     },
     {
       "section": "books",
@@ -625,8 +625,8 @@
       "section": "books",
       "collection": "quran/s087",
       "file": "results/books/quran/s087.jsonl",
-      "tasks": 7,
-      "sha256": "b6cc79edb68a11c39d48e1e69fe871259b2f534f1ac88a9e16bcc09bd63c6291"
+      "tasks": 8,
+      "sha256": "b9d01725768ceafb966ce33d64f0451fd4ea4ca88ee6774ef1226fdce10ecb7f"
     },
     {
       "section": "books",
@@ -716,8 +716,8 @@
       "section": "books",
       "collection": "quran/s100",
       "file": "results/books/quran/s100.jsonl",
-      "tasks": 1,
-      "sha256": "95fb37c03b10591e125ee8831ccaaa8091872b1a3f69fd07e36c883be7019dd9"
+      "tasks": 2,
+      "sha256": "da29598954d616ca667a438045360705c8029f4d120c995f9d0474eca2cacac9"
     },
     {
       "section": "books",
@@ -744,22 +744,22 @@
       "section": "books",
       "collection": "quran/s104",
       "file": "results/books/quran/s104.jsonl",
-      "tasks": 3,
-      "sha256": "d5d79199dd82a919fd43ada3dc7620983e362a6503cd7424553f7d43df7ebc93"
+      "tasks": 4,
+      "sha256": "0553cf57abc4054d10af5426f00e8c2387ef170df1d74cc4d4aa93e38448b28a"
     },
     {
       "section": "books",
       "collection": "quran/s105",
       "file": "results/books/quran/s105.jsonl",
-      "tasks": 2,
-      "sha256": "5ca6b66a29efb64f8939cf6aff032a81534bcfa6950a82c2cb8a57d2db2c0b68"
+      "tasks": 3,
+      "sha256": "04beb2105fea07fc550429bbbda8277ab8822296bb601b825b81ba9f78b8039f"
     },
     {
       "section": "books",
       "collection": "quran/s106",
       "file": "results/books/quran/s106.jsonl",
-      "tasks": 2,
-      "sha256": "a93cb978027ed5713002965f8a1fce292462ba0b012054cdc8719a1099e948bc"
+      "tasks": 3,
+      "sha256": "9683007e56e16a681292359ab5d631f121c9a474dda7954aa49428e0a7911dc2"
     },
     {
       "section": "books",
@@ -779,8 +779,8 @@
       "section": "books",
       "collection": "quran/s109",
       "file": "results/books/quran/s109.jsonl",
-      "tasks": 3,
-      "sha256": "9bf5881dd618915fe685aad4020caaa961eba8c26ecf9a1d08a605bddd61c39d"
+      "tasks": 4,
+      "sha256": "b971bd4943019ebd168d4333d452b1656ed4f722782c573ab4ac2f7384e49f77"
     },
     {
       "section": "books",
