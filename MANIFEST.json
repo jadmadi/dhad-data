@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-26T09:00:59.386Z",
+  "exportedAt": "2026-12-26T15:43:22.539Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 12588,
-  "uniqueTasks": 12584,
+  "fetchedRows": 13588,
+  "uniqueTasks": 13584,
   "bySection": {
     "books": 657,
     "irab": 2407,
@@ -14,7 +14,7 @@
     "nuzul": 413,
     "qiraa": 628,
     "tafsir": 446,
-    "tajwid": 1424,
+    "tajwid": 2424,
     "waqf": 4028,
     "wujuh": 172
   },
@@ -1904,66 +1904,73 @@
     },
     {
       "section": "tajwid",
+      "collection": "0246IbnCumarDuri.JuzFihiQiraat.JK001122",
+      "file": "results/tajwid/0246IbnCumarDuri.JuzFihiQiraat.JK001122.jsonl",
+      "tasks": 1,
+      "sha256": "cfb2a842489c31253b2915cce571528eabcf4a87f08d0283c3acda90a505cedb"
+    },
+    {
+      "section": "tajwid",
       "collection": "0324IbnMujahid.SabcaFiQiraat.JK000912",
       "file": "results/tajwid/0324IbnMujahid.SabcaFiQiraat.JK000912.jsonl",
-      "tasks": 10,
-      "sha256": "8be14fc278c7f7ec163dbad57361a44e7328b578f35b013c3ebd7042c58c65e1"
+      "tasks": 21,
+      "sha256": "27e26c9786a45f4d2bcae94dfd06c535d90cc26762bb95fe287edd58e211f66d"
     },
     {
       "section": "tajwid",
       "collection": "0370AbuMansurAzhari.MacaniQiraat.Shamela0008229",
       "file": "results/tajwid/0370AbuMansurAzhari.MacaniQiraat.Shamela0008229.jsonl",
-      "tasks": 16,
-      "sha256": "9d0eee3c17246008f557d7018e69f6917ff54f33a5c8cad744d5d1643d2889d2"
+      "tasks": 28,
+      "sha256": "5b639c8fdc9abf1a3787adec31ac82d6d6c43c96f38b7db409893f9dba7e87cf"
     },
     {
       "section": "tajwid",
       "collection": "0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461",
       "file": "results/tajwid/0370IbnAhmadIbnKhalawayh.HujjaFiQiraatSabca.JK000461.jsonl",
-      "tasks": 28,
-      "sha256": "76db68b40a377710726ba6c89901d9bd93658fa1a3e74182597cb6dfc9160c09"
+      "tasks": 43,
+      "sha256": "6e955aaefa2bf7aff38274407d902cb69a503ddcc545848acc001ce9c4b9c516"
     },
     {
       "section": "tajwid",
       "collection": "0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101",
       "file": "results/tajwid/0377IbnAhmadFarisi.HujjaLiQurraSabca.Shamela0035101.jsonl",
-      "tasks": 79,
-      "sha256": "bb0103d7eb648ec47cb34962a93496a6d4344fd28c171c3cd736af4dd7ba8299"
+      "tasks": 129,
+      "sha256": "161c2328da56ef783b4224db9c62cb9b1c51ac97bd8ddca16a509d8fdd6eaa33"
     },
     {
       "section": "tajwid",
       "collection": "0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104",
       "file": "results/tajwid/0381IbnHusaynNaysaburi.MabsutFiQiraatCashar.Shamela0036104.jsonl",
-      "tasks": 7,
-      "sha256": "779dbdc3d71a17fed594eab2f9a96b9274f8001bd152dfae55881b2a66f53fba"
+      "tasks": 13,
+      "sha256": "b774dc9df8a04175c7c30acb8c69e1f5f4376e4fbf625feb7c04de918b689c8f"
     },
     {
       "section": "tajwid",
       "collection": "0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660",
       "file": "results/tajwid/0392IbnJinniMawsili.MuhtasabFiTabyin.Shamela0008660.jsonl",
-      "tasks": 22,
-      "sha256": "fa1810dbed3f0f8b68dc27d39a68b9515cb325697d793f88554f4a5c497047c7"
+      "tasks": 37,
+      "sha256": "eab0a271177c0ff09b72b3da2daa7312ee0d4f9b31477179ae688c4d31a97c25"
     },
     {
       "section": "tajwid",
       "collection": "0403IbnZanjala.HujjatQiraat.JK000875",
       "file": "results/tajwid/0403IbnZanjala.HujjatQiraat.JK000875.jsonl",
-      "tasks": 12,
-      "sha256": "f3e652530ae6074b50478b2fc278f98baf77b2a2d34ffe39766dc657daf7c4ad"
+      "tasks": 21,
+      "sha256": "0aa1e386d8101fc78a845d7e8a78da5e91209580d495141244f70e4e8b124956"
     },
     {
       "section": "tajwid",
       "collection": "0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578",
       "file": "results/tajwid/0427AbuIshaqThaclabi.KashfWaBayan.Shamela0023578.jsonl",
-      "tasks": 44,
-      "sha256": "d5a73f1f2a714e7900e9b4a7d56be0d487c2ce7fc5c06b6f5c7b978e9761dd98"
+      "tasks": 63,
+      "sha256": "642088ce065a4b679a8813526c515ea8ae7e55a8eab42eb84e4a88a0385a3a34"
     },
     {
       "section": "tajwid",
       "collection": "0430AbuHasanHufi.Burhan.Sham19Y0014114",
       "file": "results/tajwid/0430AbuHasanHufi.Burhan.Sham19Y0014114.jsonl",
-      "tasks": 1,
-      "sha256": "044ad6681b671edea107c5aa099a0fe849393b948925b123396facf1a19c9aef"
+      "tasks": 6,
+      "sha256": "b31e4625e9c9167da86061b775b2670ac79906186b91c797250f86eef1ae19d0"
     },
     {
       "section": "tajwid",
@@ -1983,253 +1990,260 @@
       "section": "tajwid",
       "collection": "0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649",
       "file": "results/tajwid/0444AbuCamrDani.JamicBayanFiQiraatSabc.Shamela0037649.jsonl",
-      "tasks": 77,
-      "sha256": "ed268402700be4da8adbba731a236e87e4feda09aba3104b307939e32604c12a"
+      "tasks": 139,
+      "sha256": "8cff446f5f504a8deee4eeed4490e5ce57b7dcdd00331087f6f057ec638dd5b7"
     },
     {
       "section": "tajwid",
       "collection": "0444AbuCamrDani.TaysirFiQiraatSabc.Sham19Y0147812",
       "file": "results/tajwid/0444AbuCamrDani.TaysirFiQiraatSabc.Sham19Y0147812.jsonl",
-      "tasks": 21,
-      "sha256": "67490b1f32f1978e70e0e581decda998eba212f99fb8a670455f7bcd331e1fd6"
+      "tasks": 27,
+      "sha256": "f26154bf4c324d5a12a5a28bc1a1948f503fafda0a09580d7ff924917b5e5fd0"
     },
     {
       "section": "tajwid",
       "collection": "0444AbuCamrDani.UrjuzaMunabbiha.ShamAY0036794",
       "file": "results/tajwid/0444AbuCamrDani.UrjuzaMunabbiha.ShamAY0036794.jsonl",
-      "tasks": 8,
-      "sha256": "bda3b0f2a87e243b69211a4e3eccda832beb867b4b099a68a4929ea589375c68"
+      "tasks": 14,
+      "sha256": "9f32d033e175af65e579820c1d61855ccd41b91507449255ef47d3f81f7ca1dc"
     },
     {
       "section": "tajwid",
       "collection": "0446IbnCaliAhwazi.Wajiz.Shamela0011523",
       "file": "results/tajwid/0446IbnCaliAhwazi.Wajiz.Shamela0011523.jsonl",
-      "tasks": 23,
-      "sha256": "31c3041c8bf76c55431884964fcd9abf30d6ea8c093f5da8f2f685f0d37e0b25"
+      "tasks": 29,
+      "sha256": "a73f90bdc390997d9e8d2fa8dc6c3823a978bd8ca5fef1ef4b256baec1699090"
     },
     {
       "section": "tajwid",
       "collection": "0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228",
       "file": "results/tajwid/0455IbnKhalafSaraqusti.CunwanFiQiraatSabca.Shamela0012228.jsonl",
-      "tasks": 13,
-      "sha256": "7f3f6fd3ad8bf69ebac95dfb9d87051db85f5a2503d7f48ce2222d527297c8a5"
+      "tasks": 16,
+      "sha256": "d556a05e46d1124cb193a94d9c640ffc28967529c32debda190aaf083e01d5ec"
     },
     {
       "section": "tajwid",
       "collection": "0465IbnCaliMaghribi.KamilFiQiraat.Shamela0036957",
       "file": "results/tajwid/0465IbnCaliMaghribi.KamilFiQiraat.Shamela0036957.jsonl",
-      "tasks": 25,
-      "sha256": "bf00ada87e3f301ea5c9d7fa1466233464ff445159289aa2bb7975f49708731c"
+      "tasks": 41,
+      "sha256": "a067ea0974fa458fe0c157a603755247944e7ae1d29354c13a2510bdd42f0844"
     },
     {
       "section": "tajwid",
       "collection": "0468IbnAhmadWahidiNaysaburi.WajizFiTafsir.Tafsir08060",
       "file": "results/tajwid/0468IbnAhmadWahidiNaysaburi.WajizFiTafsir.Tafsir08060.jsonl",
-      "tasks": 6,
-      "sha256": "e5fbe7c0a2efbccdfd4e5d4a7c40f08ec7fb8f46642c48aec241935dc3c93010"
+      "tasks": 8,
+      "sha256": "c5cdb2b248e9b53277d7382564621c3e9615a70ed044e7e5d69a6c41d211aeb8"
     },
     {
       "section": "tajwid",
       "collection": "0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795",
       "file": "results/tajwid/0500AhmadAndarabi.IdahFiQiraat.ShamAY0036795.jsonl",
-      "tasks": 35,
-      "sha256": "de80579fa67dcb8f58cebc0211a1f0c730c5c1510c7d320d782b22867003acba"
+      "tasks": 67,
+      "sha256": "fd45e38671e6281c2a309f8a6896ba3199b971e50e10f23ba6620962dc100ce9"
     },
     {
       "section": "tajwid",
       "collection": "0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580",
       "file": "results/tajwid/0505IbnHamzaTajQurraKirmani.AsrarTikrar.Shamela0003580.jsonl",
-      "tasks": 2,
-      "sha256": "b5b6c21eb7afa03218a071f0ab95f3c02217473cc778547f9bf916c7b036c65f"
+      "tasks": 5,
+      "sha256": "18235c4f49d8151c835adab1596155371759403c16b632cf3b42b869ad0fe52f"
     },
     {
       "section": "tajwid",
       "collection": "0540IbnBadhish.IqnacFiQiraat.Shamela0010017",
       "file": "results/tajwid/0540IbnBadhish.IqnacFiQiraat.Shamela0010017.jsonl",
-      "tasks": 39,
-      "sha256": "3ba55b47946ae7cd27ae2b6305062bbc3954e8a6b317fec20e1c937285f5a583"
+      "tasks": 80,
+      "sha256": "7e1ffd82154f1c94093db34d400759995485c83b36c9b82067e359613f6981f3"
     },
     {
       "section": "tajwid",
       "collection": "0553BayanHaqqNaysaburi.BahirBurhan.Shamela0037538",
       "file": "results/tajwid/0553BayanHaqqNaysaburi.BahirBurhan.Shamela0037538.jsonl",
-      "tasks": 6,
-      "sha256": "ecda8b0346f851fdf1f61f867b7a222e75dfff08c3e7f218562a44e86e24ea32"
+      "tasks": 16,
+      "sha256": "e9e84ca2517e16d2241daeb9c9870d08c93058831cc9b716d80f446e5a8a1ff9"
+    },
+    {
+      "section": "tajwid",
+      "collection": "0620IbnQudamaMaqdisi.Burhan.ShamAY0034079",
+      "file": "results/tajwid/0620IbnQudamaMaqdisi.Burhan.ShamAY0034079.jsonl",
+      "tasks": 1,
+      "sha256": "aafaba076eb9e6789ef84139ed221c72aaa4c9961f997e5ce65b724869b4f329"
     },
     {
       "section": "tajwid",
       "collection": "0643CaliSakhawi.JamalQurra.Shamela0010460",
       "file": "results/tajwid/0643CaliSakhawi.JamalQurra.Shamela0010460.jsonl",
-      "tasks": 11,
-      "sha256": "a1d18bf2f3fc9470695539db47690aafaaf45960e9da60e9b10dfcace13e6a99"
+      "tasks": 25,
+      "sha256": "b078d51323207c548ebfa578cb23010c22473b58e0691cff2e22f062afde3dab"
     },
     {
       "section": "tajwid",
       "collection": "0665AbuShama.IbrazMacani.JK001292",
       "file": "results/tajwid/0665AbuShama.IbrazMacani.JK001292.jsonl",
-      "tasks": 112,
-      "sha256": "f215ec0fcaa4017b2a22b2ddfc08f65b8f807ed83abcdfa54ee014b280211b78"
+      "tasks": 185,
+      "sha256": "1709c0b0c05bb11dbab93431304663c3b4e8dccc75b177ae8cf2d8b6cc978168"
     },
     {
       "section": "tajwid",
       "collection": "0665AbuShama.MurshidWajiz.Shamela0022676",
       "file": "results/tajwid/0665AbuShama.MurshidWajiz.Shamela0022676.jsonl",
-      "tasks": 4,
-      "sha256": "9e550101ed5d9268cb77cdda7aceb9f1e37197d59adfb4ba4a28cce4529027fb"
+      "tasks": 9,
+      "sha256": "a8359035243473df81efe160bda33f86638adeb212a752b34156fd8ade6a6886"
     },
     {
       "section": "tajwid",
       "collection": "0705AbuMuhammadMalaqi.DurrNathir.Sham19Y0016999",
       "file": "results/tajwid/0705AbuMuhammadMalaqi.DurrNathir.Sham19Y0016999.jsonl",
-      "tasks": 83,
-      "sha256": "548fc2303bd94b3ffde5a48ed7688e20879bdf5c9bcc19f6b53aed29ea3cb601"
+      "tasks": 127,
+      "sha256": "67fbe351b7e2998dcc9ccecfb3d8d99d4c33ada159340e613f1a345af19e9f81"
     },
     {
       "section": "tajwid",
       "collection": "0708IbnIbrahimAbuJacfarGharnati.Burhan.Shamela0001388",
       "file": "results/tajwid/0708IbnIbrahimAbuJacfarGharnati.Burhan.Shamela0001388.jsonl",
-      "tasks": 1,
-      "sha256": "e1fe6f04b6f835124ffc4cfce310fdf74f8d88b1977f8ce320c41257c260e534"
+      "tasks": 3,
+      "sha256": "8ea3e123f6663e5bfcd57fced6bb0679fd55814340f0d69f65ad6fc2dd5dc655"
     },
     {
       "section": "tajwid",
       "collection": "0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864",
       "file": "results/tajwid/0741CabdAllahWasiti.KanzFiQiraatCashr.Shamela0029864.jsonl",
-      "tasks": 27,
-      "sha256": "dcf639b5a4080660ae1f66f4719256b29877a0a0fc4c1f77e412e3e8cadd6848"
+      "tasks": 51,
+      "sha256": "a7daef6c80f6887c3a5d7284614fc20076fc4a2a4a3ee2cd024f02040adca561"
     },
     {
       "section": "tajwid",
       "collection": "0743Diwani.RawdatTaqrir.Sham19Y0145211",
       "file": "results/tajwid/0743Diwani.RawdatTaqrir.Sham19Y0145211.jsonl",
-      "tasks": 4,
-      "sha256": "2d3c9f907c4d597eb4613ab877b3d938e47f585a71dd5b1141a83e4fe56cd6ae"
+      "tasks": 5,
+      "sha256": "e8a26567d99695e61600c99a4e03a6537943bc6fe5206925c2d2a635c1c00342"
     },
     {
       "section": "tajwid",
       "collection": "0779IbnYusufAndalusiGharnati.TuhfatAqran.Shamela0001396",
       "file": "results/tajwid/0779IbnYusufAndalusiGharnati.TuhfatAqran.Shamela0001396.jsonl",
-      "tasks": 4,
-      "sha256": "351c7670659984d483e675e8d35472328f6c12af85b0d6d092ec66601c747d96"
+      "tasks": 5,
+      "sha256": "d350d278c7fb29beeeb44fea8ffd5ca59d4a1eeed83edc40cb66c77de8060b32"
     },
     {
       "section": "tajwid",
       "collection": "0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886",
       "file": "results/tajwid/0791IbnCumarHalabiHamawi.QawacidWaIsharat.JK000886.jsonl",
-      "tasks": 2,
-      "sha256": "71981af0fda73cfef72b528292ecc783d1df728946713020c1a690f4f04498cc"
+      "tasks": 5,
+      "sha256": "583f7936907001ffdcb332c4672183f3f75bd7a99c15a1d217351ec557e22abf"
     },
     {
       "section": "tajwid",
       "collection": "0794BadrDinZarkashi.BurhanFiCulumQuran.JK000162",
       "file": "results/tajwid/0794BadrDinZarkashi.BurhanFiCulumQuran.JK000162.jsonl",
-      "tasks": 30,
-      "sha256": "59e03c660930711a0b189122bb155eb24427c92ad413634713e59711a70f0002"
+      "tasks": 50,
+      "sha256": "7a4c8b6da1bd6964feb7a9d795dce43a2a2965384db05d6717a10240630e855f"
     },
     {
       "section": "tajwid",
       "collection": "0801IbnCuthmanIbnQasihBaghdadiCudhri.SirajQari.Shamela0095577",
       "file": "results/tajwid/0801IbnCuthmanIbnQasihBaghdadiCudhri.SirajQari.Shamela0095577.jsonl",
-      "tasks": 47,
-      "sha256": "3c6f051a99bd26819ef203cbe4b4de4494ae181abefb1cc8b9b9e1ffd48d7fe5"
+      "tasks": 96,
+      "sha256": "dfeb485c2ce900f71c943e9628865f34dd27a646806e622e1d0a21840bf0fe01"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.ManzumaJazariyya.Shamela0012093",
       "file": "results/tajwid/0833IbnJazari.ManzumaJazariyya.Shamela0012093.jsonl",
-      "tasks": 1,
-      "sha256": "166d981eb10608b92965f7164f3cead491f7a80b5e40ca60238a740d236adc4b"
+      "tasks": 2,
+      "sha256": "be72fca0174853a378bb67051ef28cfeeb98c9a09fd4b3744c7bd0040073b728"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.MatnTayyibatNashr.Shamela0007795",
       "file": "results/tajwid/0833IbnJazari.MatnTayyibatNashr.Shamela0007795.jsonl",
-      "tasks": 2,
-      "sha256": "ff173a13d1dd6630e3b20561c654d13071edc51aa8c1d351f68e969664a07e4e"
+      "tasks": 5,
+      "sha256": "53e3d4024fb0ce15a69bd327de4148eb3a5e14901735cbf1919f61e7d5bb10cc"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.Nashr.Shamela0022642",
       "file": "results/tajwid/0833IbnJazari.Nashr.Shamela0022642.jsonl",
-      "tasks": 146,
-      "sha256": "28fbdebedf01964c10492fe4ade87b941612673d6985549e6c8db387024f424a"
+      "tasks": 241,
+      "sha256": "d920268a33dfb04496b2b11fddf7cc160e4d61d3c8f6c6a8efde1328ca7cad4a"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.TahbirTaysir.JK009168",
       "file": "results/tajwid/0833IbnJazari.TahbirTaysir.JK009168.jsonl",
-      "tasks": 11,
-      "sha256": "ecc7fbc9869acb97f24a778fee1aeedc3fa6c260b576469dcf5c0a3a3a38640b"
+      "tasks": 24,
+      "sha256": "7ecdf9503de80728ccf716a2c51c56a9ec73947fb8c8dd07f658e2f2693756f5"
     },
     {
       "section": "tajwid",
       "collection": "0833IbnJazari.TamhidFiCulumTajwid.Shamela0008194",
       "file": "results/tajwid/0833IbnJazari.TamhidFiCulumTajwid.Shamela0008194.jsonl",
-      "tasks": 23,
-      "sha256": "75b6ab90a78e8361133cdcc5f2d303e5e93b15ff9602d3da99dfab7c05957320"
+      "tasks": 32,
+      "sha256": "9696aaa362b047efd71ace5e38d76777ec9c3ae64bc6634eefb3e4f1e88dfac0"
     },
     {
       "section": "tajwid",
       "collection": "0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596",
       "file": "results/tajwid/0835ShihabDinIbnJazari.SharhTayyibatNashr.Shamela0029596.jsonl",
-      "tasks": 39,
-      "sha256": "8bb28afffe2c6892b0c54320ca7ad2685edd018ac0e955fcab4e32acd86adcec"
+      "tasks": 71,
+      "sha256": "236191d03b793888dba58fab88bbf96476c7af6eca016063b69266eaa4da8509"
     },
     {
       "section": "tajwid",
       "collection": "0857MuhibbDinNuwayri.SharhTayyibatNashr.Shamela0038740",
       "file": "results/tajwid/0857MuhibbDinNuwayri.SharhTayyibatNashr.Shamela0038740.jsonl",
-      "tasks": 136,
-      "sha256": "19c77fa2d567a604cf9b465d5a0135dc2494d58f596e013b14ebff76bf7dacac"
+      "tasks": 226,
+      "sha256": "58ec543bf838e093d55fa763994378b3ef9208553df907c49bc1af9e61907e64"
     },
     {
       "section": "tajwid",
       "collection": "0929MuhammadShaqrunWahrani.TaqribManafic.ShamAY0036803",
       "file": "results/tajwid/0929MuhammadShaqrunWahrani.TaqribManafic.ShamAY0036803.jsonl",
-      "tasks": 2,
-      "sha256": "6c088371eee256a5980b8a8d8d949489ff7e516970e089516ccb6da452041453"
+      "tasks": 6,
+      "sha256": "addedfe968981caed65c75270c13a300f8cf8bc604b0da02994096bdb26d9885"
     },
     {
       "section": "tajwid",
       "collection": "0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080",
       "file": "results/tajwid/0938IbnQasimSirajDinNashshar.Mukarrar.Shamela0038080.jsonl",
-      "tasks": 36,
-      "sha256": "d00dc06d569638f6f74eb42d056615f218741b8107c2bcbd3a8e5b6a2a3d5e9e"
+      "tasks": 63,
+      "sha256": "21f9cb98b568a5f0625862fba9608c34b34270c7344bf8fb4490a3511d380028"
     },
     {
       "section": "tajwid",
       "collection": "0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792",
       "file": "results/tajwid/0979ShihabDinTibi.MufidFiTajrid.ShamAY0036792.jsonl",
-      "tasks": 3,
-      "sha256": "80dfb0f80e5bb60a77e22f8f73e74ac5ad5884c4207accb479c2af869e7b1298"
+      "tasks": 5,
+      "sha256": "309041249d9051e9055fa4c1abd78570a9e1217fc675296847ea7e6eb1788094"
     },
     {
       "section": "tajwid",
       "collection": "1083IbnBalbanDimashqi.BughyatMustafid.Sham19Y0017674",
       "file": "results/tajwid/1083IbnBalbanDimashqi.BughyatMustafid.Sham19Y0017674.jsonl",
-      "tasks": 7,
-      "sha256": "a2153c8c79362f2ef25066ea06af4362c39b8768a7171b24ab08a004903b45ce"
+      "tasks": 9,
+      "sha256": "6e4b4e99dcb8e26c9446609e26dddff2b0bc4d03796527fa488cd148d1504a5a"
     },
     {
       "section": "tajwid",
       "collection": "1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080",
       "file": "results/tajwid/1117IbnMuhammadSharafDinDimyatti.IthafFudalaBashar.JK001080.jsonl",
-      "tasks": 117,
-      "sha256": "8c1c08dc388d56dc60abe00d7ed95c49a9be01c60a416c1b8a76a4dcf8c87d9d"
+      "tasks": 199,
+      "sha256": "04d44544d7657afbdef3ea1e8ad886f1574e21084cd144f8813eb6b65ca5e832"
     },
     {
       "section": "tajwid",
       "collection": "1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083",
       "file": "results/tajwid/1118IbnMuhammadNuriSafaqsi.GhaythNafc.Shamela0027083.jsonl",
-      "tasks": 95,
-      "sha256": "155d4e8faf0675639aa7c8809b6d8f46b1dcea9ae8dec449e4e2efb2554738b4"
+      "tasks": 155,
+      "sha256": "7e2822bbaa63f01594e0105153885412e4a8372ff05d6da47ee1422da4e902e1"
     },
     {
       "section": "tajwid",
       "collection": "1156MustafaIzmiri.TahrirNashr.ShamAY0031692",
       "file": "results/tajwid/1156MustafaIzmiri.TahrirNashr.ShamAY0031692.jsonl",
-      "tasks": 5,
-      "sha256": "d39fb5e8da233ee78d30bdca4a65997c286dbbe5fba1f7dddb6d3854f3d818e1"
+      "tasks": 18,
+      "sha256": "66e2e7214cd62508101fde3f53e4ed99d9e5a1c2426bfd540f691cc26c12fd43"
     },
     {
       "section": "waqf",
