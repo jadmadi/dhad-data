@@ -1,16 +1,16 @@
 {
-  "exportedAt": "2026-12-27T16:50:54.048Z",
+  "exportedAt": "2026-12-27T17:26:41.729Z",
   "source": "https://dhadproject.org/api/export",
   "filter": {
     "owner": "jadmadi"
   },
   "selection": "latest accepted result per task for owner jadmadi",
-  "fetchedRows": 18573,
-  "uniqueTasks": 18568,
+  "fetchedRows": 18677,
+  "uniqueTasks": 18672,
   "bySection": {
     "books": 2959,
     "irab": 2407,
-    "lemma": 1605,
+    "lemma": 1709,
     "names": 2409,
     "nuzul": 413,
     "qiraa": 628,
@@ -829,8 +829,8 @@
       "section": "lemma",
       "collection": "quran",
       "file": "results/lemma/quran.jsonl",
-      "tasks": 1605,
-      "sha256": "a5240b85c4025273c0a9a1ba0c8e14b25c7cf78102a68f81ff6bed2b3473d62f"
+      "tasks": 1709,
+      "sha256": "eb8fd06c8049a8bb376434b97bae4876d9b8afbda1b1af4aff3df8a79dee4010"
     },
     {
       "section": "names",
